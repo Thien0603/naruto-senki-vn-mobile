@@ -287,18 +287,32 @@ def ensure_lua_src():
         os.path.join(REPO, "external", "lua-5.1.5", "src"),
         os.path.join(BUILD_DIR, "lua-5.1.5", "src"),
     ]
+    lua_dir = None
     for cand in candidates:
         if os.path.isdir(cand) and os.path.exists(os.path.join(cand, "lua.h")):
-            return cand
+            lua_dir = cand
+            break
 
-    os.makedirs(BUILD_DIR, exist_ok=True)
-    tgz = os.path.join(BUILD_DIR, "lua-5.1.5.tar.gz")
-    if not os.path.exists(tgz):
-        print(f"Downloading Lua 5.1.5 from {LUA_URL}...")
-        urllib.request.urlretrieve(LUA_URL, tgz)
-    with tarfile.open(tgz, "r:gz") as tf:
-        tf.extractall(BUILD_DIR)
-    return os.path.join(BUILD_DIR, "lua-5.1.5", "src")
+    if lua_dir is None:
+        os.makedirs(BUILD_DIR, exist_ok=True)
+        tgz = os.path.join(BUILD_DIR, "lua-5.1.5.tar.gz")
+        if not os.path.exists(tgz):
+            print(f"Downloading Lua 5.1.5 from {LUA_URL}...")
+            urllib.request.urlretrieve(LUA_URL, tgz)
+        with tarfile.open(tgz, "r:gz") as tf:
+            tf.extractall(BUILD_DIR)
+        lua_dir = os.path.join(BUILD_DIR, "lua-5.1.5", "src")
+
+    # iOS SDK marks system() API_UNAVAILABLE(ios); patch os.execute stub
+    loslib = os.path.join(lua_dir, "loslib.c")
+    if os.path.exists(loslib):
+        with open(loslib, "r", encoding="utf-8", errors="ignore") as f:
+            src_text = f.read()
+        old_call = "system(luaL_optstring(L, 1, NULL))"
+        if old_call in src_text:
+            with open(loslib, "w", encoding="utf-8") as f:
+                f.write(src_text.replace(old_call, "(-1)"))
+    return lua_dir
 
 
 def find_xcode_tools():
@@ -440,10 +454,36 @@ def main():
         f"-I{REPO}/cocos2dx",
         f"-I{REPO}/cocos2dx/include",
         f"-I{REPO}/cocos2dx/cocoa",
+        f"-I{REPO}/cocos2dx/actions",
+        f"-I{REPO}/cocos2dx/base",
+        f"-I{REPO}/cocos2dx/base_nodes",
+        f"-I{REPO}/cocos2dx/draw_nodes",
+        f"-I{REPO}/cocos2dx/effects",
+        f"-I{REPO}/cocos2dx/keypad_dispatcher",
+        f"-I{REPO}/cocos2dx/label_nodes",
+        f"-I{REPO}/cocos2dx/layers_scenes_transitions_nodes",
+        f"-I{REPO}/cocos2dx/menu_nodes",
+        f"-I{REPO}/cocos2dx/misc_nodes",
+        f"-I{REPO}/cocos2dx/particle_nodes",
+        f"-I{REPO}/cocos2dx/platform",
         f"-I{REPO}/cocos2dx/kazmath/include",
         f"-I{REPO}/cocos2dx/platform/ios",
         f"-I{REPO}/cocos2dx/platform/ios/Simulation",
         f"-I{REPO}/cocos2dx/platform/third_party/ios",
+        f"-I{REPO}/cocos2dx/script_support",
+        f"-I{REPO}/cocos2dx/shaders",
+        f"-I{REPO}/cocos2dx/sprite_nodes",
+        f"-I{REPO}/cocos2dx/support",
+        f"-I{REPO}/cocos2dx/support/component",
+        f"-I{REPO}/cocos2dx/support/data_support",
+        f"-I{REPO}/cocos2dx/support/image_support",
+        f"-I{REPO}/cocos2dx/support/tinyxml2",
+        f"-I{REPO}/cocos2dx/support/user_default",
+        f"-I{REPO}/cocos2dx/support/zip_support",
+        f"-I{REPO}/cocos2dx/text_input_node",
+        f"-I{REPO}/cocos2dx/textures",
+        f"-I{REPO}/cocos2dx/tilemap_parallax_nodes",
+        f"-I{REPO}/cocos2dx/touch_dispatcher",
         f"-I{REPO}/CocosDenshion/include",
         f"-I{REPO}/CocosDenshion/ios",
         f"-I{REPO}/extensions",
@@ -568,7 +608,7 @@ def main():
             if idx % 25 == 0 or idx == len(tasks):
                 print(f"[ios] Progress: {idx}/{len(tasks)} (errors={len(errors)})")
     if errors:
-        raise RuntimeError("\n\n".join(errors[:5]))
+        raise RuntimeError("\n\n".join(errors[:15]))
 
     lib_lua = os.path.join(OBJ_ROOT, "liblua51.a")
     lib_sql = os.path.join(OBJ_ROOT, "libsqlite3.a")
