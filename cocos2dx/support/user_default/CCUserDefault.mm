@@ -30,6 +30,7 @@
 #import "platform/CCPlatformMacros.h"
 
 #if (CC_TARGET_PLATFORM == CC_PLATFORM_IOS) || (CC_TARGET_PLATFORM == CC_PLATFORM_MAC)
+#import <Foundation/Foundation.h>
 
 
 #define XML_FILE_NAME "UserDefault.xml"

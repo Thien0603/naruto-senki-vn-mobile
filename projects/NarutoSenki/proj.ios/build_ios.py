@@ -491,9 +491,9 @@ def main():
     ]
 
     c_flags = arch_flags + warn_flags + cocos_inc
-    cxx_flags = arch_flags + ["-std=c++20"] + warn_flags + cocos_inc
+    cxx_flags = arch_flags + ["-std=c++17"] + warn_flags + cocos_inc
     m_flags = arch_flags + ["-x", "objective-c", "-fno-objc-arc"] + warn_flags + cocos_inc
-    mm_flags = arch_flags + ["-x", "objective-c++", "-std=c++20", "-fno-objc-arc"] + warn_flags + cocos_inc
+    mm_flags = arch_flags + ["-x", "objective-c++", "-std=c++17", "-fno-objc-arc"] + warn_flags + cocos_inc
 
     def pick_tool_and_flags(path, extra_inc):
         low = path.lower()
