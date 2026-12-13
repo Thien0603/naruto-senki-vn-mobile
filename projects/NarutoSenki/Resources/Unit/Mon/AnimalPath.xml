@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+ <unit>
+   
+    <action name="Idle">
+	 <data>
+	    <p type="attackType">Sanshouuo</p>
+        <p type="attackValue">0</p>
+        <p type="attackRangeX">66</p>
+        <p type="attackRangeY">93</p>
+        <p type="cd">224</p>
+      </data>
+      <frame>
+          <f>Pain_Skill06_01</f>
+          <f>Pain_Skill06_02</f>
+          <f>Pain_Skill06_03</f>
+          <f>Pain_Skill06_04</f>
+          <f>Pain_Skill06_05</f>
+          <f>Pain_Skill06_06</f>
+          <f>Pain_Skill06_07</f>
+          <f>Pain_Skill06_01</f>
+          <f>Pain_Skill06_02</f>
+          <f>Pain_Skill06_03</f>
+          <f>Pain_Skill06_04</f>
+          <f>Pain_Skill06_05</f>
+          <f>Pain_Skill06_06</f>
+          <f>Pain_Skill06_07</f>
+          <f>Pain_Skill06_01</f>
+          <f>Pain_Skill06_02</f>
+          <f>Pain_Skill06_03</f>
+          <f>Pain_Skill06_04</f>
+          <f>Pain_Skill06_05</f>
+          <f>Pain_Skill06_06</f>
+          <f>Pain_Skill06_07</f>
+           <e type="setDetonation">0</e>
+        <e type="setSkillEffect">smk</e>
+      </frame>
+    </action>
+   
+    <action name="Walk">
+      <frame>
+          <f>Pain_Skill06_08</f>
+          <f>Pain_Skill06_09</f>
+          <f>Pain_Skill06_10</f>
+          <f>Pain_Skill06_11</f>
+          <f>Pain_Skill06_12</f>
+          <f>Pain_Skill06_13</f>
+      </frame>
+    </action>
+   
+    <action name="Hurt">
+      <frame>
+
+      </frame>
+    </action>
+   
+   <action name="AirHurt">
+     <frame>
+
+     </frame>
+   </action>
+   
+   <action name="KnockDown">
+      <frame>
+
+      </frame>
+    </action>
+   
+    <action name="Float">
+      <frame>
+  
+      </frame>
+    </action>
+   
+    <action name="Dead">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="nAttack">
+      <data>
+	    <p type="attackType">aAttack</p>
+        <p type="attackValue">100</p>
+        <p type="attackRangeX">32</p>
+        <p type="attackRangeY">32</p>
+        <p type="cd">0</p>
+      </data>
+      <frame>
+          <f>Pain_Skill06_37</f>
+          <f>Pain_Skill06_36</f>
+          <f>Pain_Skill06_38</f>
+        <e type="setAttackBox">l_hit</e>
+          <f>Pain_Skill06_39</f>
+          <f>Pain_Skill06_40</f>
+        <e type="setAttackBox">l_hit</e>
+          <f>Pain_Skill06_41</f>
+          <f>Pain_Skill06_42</f>
+        <e type="setAttackBox">l_hit</e>
+          <f>Pain_Skill06_43</f>
+          <f>Pain_Skill06_44</f>
+        <e type="setAttackBox">l_hit</e>
+          <f>Pain_Skill06_45</f>
+          <f>Pain_Skill06_14</f>
+          <f>Pain_Skill06_15</f>
+          <f>Pain_Skill06_17</f>
+          <f>Pain_Skill06_16</f>
+        <e type="setAttackBox">l_hit</e>
+          <f>Pain_Skill06_18</f>
+          <f>Pain_Skill06_19</f>
+          <f>Pain_Skill06_20</f>
+          <f>Pain_Skill06_21</f>
+        <e type="setAttackBox">l_hit</e>
+          <f>Pain_Skill06_22</f>
+        <e type="setAttackBox">c_hit</e>
+      <e type="setDetonation">0</e>
+        <e type="setSkillEffect">smk</e>
+      </frame>
+    </action>
+
+   
+</unit>

@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+ <unit>
+   
+    <action name="Idle">
+	 <data>
+	    <p type="attackType">HugeSRK</p>
+        <p type="attackValue">0</p>
+        <p type="attackRangeX">49</p>
+        <p type="attackRangeY">47</p>
+        <p type="cd">0</p>
+      </data>
+      <frame>
+        <f>HugeSRK_Move_02</f>
+      </frame>
+    </action>
+   
+    <action name="Walk">
+      <frame>
+
+      </frame>
+    </action>
+   
+    <action name="Hurt">
+      <frame>
+      </frame>
+    </action>
+   
+   <action name="AirHurt">
+     <frame>
+
+     </frame>
+   </action>
+   
+   <action name="KnockDown">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="Float">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="Dead">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="nAttack">
+      <data>
+	    <p type="attackType">nAttack</p>
+        <p type="attackValue">130</p>
+        <p type="attackRangeX">2</p>
+        <p type="attackRangeY">0</p>
+        <p type="cd">0</p>
+      </data>
+      <frame>
+        <f>HugeSRK_Move_01</f>
+               <e type="setChargeB">49</e>
+            <f>HugeSRK_Move_01</f>
+               <e type="setChargeB">49</e>
+        <f>HugeSRK_Move_01</f>
+               <e type="setChargeB">49</e>
+            <f>HugeSRK_Move_01</f>
+               <e type="setChargeB">49</e>
+            <e type="setAttackBox">bl_hit</e>
+            
+            <f>HugeSRK_Move_02</f>  
+               <e type="setChargeB">-19</e>
+            <e type="setAttackBox">bl_hit</e>  
+            <f>HugeSRK_Move_03</f>         
+               <e type="setChargeB">-19</e>
+            <e type="setAttackBox">bl_hit</e>  
+            <f>HugeSRK_Move_04</f>      
+               <e type="setChargeB">-19</e>
+            <e type="setAttackBox">bl_hit</e>  
+            <f>HugeSRK_Move_05</f>           
+            <e type="setAttackBox">bl_hit</e>  
+               <e type="setChargeB">-19</e>
+          <e type="setSound">Audio/Hiruzen/火龙炎弹02.mp3</e> 
+              <f>HugeSRK_Move_06</f>    
+            <e type="setAttackBox">bl_hit</e>  
+               <e type="setChargeB">-19</e>
+              <f>HugeSRK_Move_07</f>    
+            <e type="setAttackBox">bl_hit</e>  
+               <e type="setChargeB">-19</e>
+              <f>HugeSRK_Move_08</f>    
+            <e type="setAttackBox">bl_hit</e>  
+               <e type="setChargeB">-19</e>
+              <f>HugeSRK_Move_09</f>    
+            <e type="setAttackBox">bl_hit</e>  
+               <e type="setChargeB">-19</e>
+              <f>HugeSRK_Move_010</f>
+            <e type="setAttackBox">bl_hit</e>      
+               <e type="setChargeB">-19</e>
+              
+       
+            <f>HugeSRK_Move_012</f>  
+               <e type="setChargeB">-19</e>
+            <e type="setAttackBox">bl_hit</e>  
+            <f>HugeSRK_Move_013</f>         
+               <e type="setChargeB">-19</e>
+            <e type="setAttackBox">bl_hit</e>  
+            <f>HugeSRK_Move_014</f>      
+               <e type="setChargeB">-19</e>
+            <e type="setAttackBox">bl_hit</e>  
+            <f>HugeSRK_Move_015</f>           
+            <e type="setAttackBox">bl_hit</e>  
+               <e type="setChargeB">-19</e>
+              <f>HugeSRK_Move_016</f>    
+            <e type="setAttackBox">bl_hit</e>  
+               <e type="setChargeB">-19</e>
+          <e type="setDetonation">0</e>
+      </frame>
+    </action>
+
+</unit>

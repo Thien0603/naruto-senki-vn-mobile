@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.0" tiledversion="1.1.6" orientation="orthogonal" renderorder="right-down" width="96" height="10" tilewidth="32" tileheight="32" infinite="0" nextobjectid="13">
+ <tileset firstgid="1" name="tile2" tilewidth="32" tileheight="32" tilecount="1024" columns="32">
+  <image source="tile3.png" width="1024" height="1024"/>
+ </tileset>
+ <layer name="floor" width="96" height="10">
+  <data encoding="base64" compression="gzip">
+   H4sIAAAAAAAAC+3T8xcWZhzG4TctLptbrmW7tpZdy1y2t2Xbtt1yy9ayXVu2be3a39H7Oef6/Tn3+T6BQLBgwYIF+xrrTR/60o/+DGAggxjMEIYyjOGMYCSjGM0YxjKO8UxgIpOYzBSmMo3pzGAms7gWIhC4zg1ucovb3OEu97jPAx7yiMc84SnPeM4LXvKK17zhLe94zwc+8onPfCEQMhD4MVQg8BOF+ZkiFKUYxSlBSUpRmjKUpRzlqUBFKvELlalCVapRnRrUpBa1qUNd6jHbM+Ywl3nMZwELWcRi/mQJS1nGclawklWs5i/WsJZ1rGcDG9nEZrawlW1sZwchbBCSUIQmDN8QlnCEJwIRicS3RCYKUYlGdGIQk1jEJg5xiUd8EpCQRCQmCd/xqw3q04CGNKIxTWhKM5rTgpa0ojVtaEs72tOBjvzG7/xBJzrTha50ozs96EkvdtpgF7vZw9/sZR/7OcBBDnGYIxzlGMc5wUlOcZoznOUc57nARf7hXy5xmStc5XsbJCUZyUlBSlKRmjSk5QfSkZ4MZCQTmclCVrKRnRzkJBe5yUNe8pGfAhSkEL1t0Ie+9KM/AxjIIAYzhKEMYzgjGMkoRjOGsYxjPBOYyCQmM4WpTGM6M5jJLK7Z4Do3uMktbnOHu9zjPg94yCMe84SnPOM5L3jJK17zhre84z0f+MgnPvMl8P/x+/82+InC/EwRilKM4pSgJKUoTRnKUo7yVKAilfiFylShKtWoTg1qUova1KEu9ZhtgznMZR7zWcBCFrGYP1nCUpaxnBWsZBWr+Ys1rGUd69nARjaxmS1sZRvb2UEIG4QkFKEJwzeEJRzhiUBEIvEtkYlCVKIRnRjEJBaxiUNc4hGfBCQkEYlJwnf8aoP6NKAhjWhME5rSjOa0oCWtaE0b2tKO9nSgI7/xO3/Qic50oSvd6E4PetKLnTbYxW728Dd72cd+DnCQQxzmCEc5xnFOcJJTnOYMZznHeS5wkX/4l0tc5gpX+d4GSUlGclKQklSkJg1p+YF0pCcDGclEZrKQlWxkJwc5yUVu8pCXfOSnAAUpRG8b9KEv/ejPAAYyiMEMYSjDGM4IRjKK0YxhLOMYzwQmMonJTGEq05jODGYyi2s2uM4NbnKL29zhLve4zwMe8ojHPOEpz3jOC17yite84S3veM8HPvKJz3whEDoQLFiwYMGCBQv21fUfi6ocLQAYAAA=
+  </data>
+ </layer>
+ <layer name="background" width="96" height="10">
+  <data encoding="base64" compression="gzip">
+   H4sIAAAAAAAAC+3U9ZMXRADG4e/RXcfRnXccnUccIUgKooSiiNKdR7eBhIrSoBJi0BiAgUp3d5ctYdA2PM74Vzj7mXlmf953djYqEokkIzkpSEkqUpOGtKQjPRnISCYyk4WsZCOa7MSQg5zkIjd5yEs+8lOAghSiY1Qk0onOdKEr3ehOD3rSi970oS/96M8ABjKIJAYzhKEMYzgjGMkoRjOGsYxjPJtdfgtb2cZ2drCTXexmD3vZx34OcJBDHOYIRznGcU5wklOc5gxnOcd5LnCRSxS2QRGKUozilKAkscRRinhKU4aylKM8FahIJSpThapUI4Hq1KAmtUikNnWoy7M2eI7neYEJvMhEJjGZKbzEy7zCVF7lNaYxnRnMZBazmcNc5vE6b/Am81nAQhbxlQ2+5hu+5Tu+5wd+5DJXuMo1fuJnfuFXrnODm9ziNne4y2/8zh/8yV/8zT/c++/R13M8QH0a8CANaURjmtCUZjxEc1rwMC15hEdpRWva0JbHeJx2PMGTtOcpOvA0z/CWDRbzNu/wLu+xhKUsYzkrWMkqVvM+H/AhH7GGtazjYz7hUz5jPZ/zBV+ygY1sIsoGyUhOClKSitSkIS3pSE8GMpKJzGQhK9mIJjsx5CAnuchNHvKSj/wUoCCF6GiDTnSmC13pRnd60JNe9KYPfelHfwYwkEEkMZghDGUYwxnBSEYxmjGMZRzj2WyDLWxlG9vZwU52sZs97GUf+znAQQ5xmCMc5RjHOcFJTnGaM5zlHOe5wEUuUdgGRShKMYpTgpLEEkcp4ilNGcpSjvJUoCKVqEwVqlKNBKpTg5rUIpHa1KHuv59+KBQKhUKhUCgUCoVCoVDof919EHhTjgAYAAA=
+  </data>
+ </layer>
+ <objectgroup name="object">
+  <object id="1" name="SpawnPoint01" x="352" y="160" width="32" height="32"/>
+  <object id="2" name="SpawnPoint02" x="352" y="256" width="32" height="32"/>
+  <object id="3" name="SpawnPoint03" x="304" y="208" width="32" height="32"/>
+  <object id="4" name="SpawnPoint04" x="2688" y="160" width="32" height="32"/>
+  <object id="5" name="SpawnPoint05" x="2736" y="208" width="32" height="32"/>
+  <object id="6" name="SpawnPoint06" x="2688" y="256" width="32" height="32"/>
+ </objectgroup>
+ <objectgroup name="meta">
+  <object id="7" name="KonohaTower2" x="1056" y="160" width="96" height="128">
+   <properties>
+    <property name="Collidable" value="true"/>
+   </properties>
+  </object>
+  <object id="8" name="KonohaTower1" x="544" y="160" width="96" height="128">
+   <properties>
+    <property name="Collidable" value="true"/>
+   </properties>
+  </object>
+  <object id="9" name="KonohaCenter" x="160" y="160" width="96" height="128">
+   <properties>
+    <property name="Collidable" value="true"/>
+   </properties>
+  </object>
+  <object id="10" name="AkatsukiTower2" x="1920" y="160" width="96" height="128">
+   <properties>
+    <property name="Collidable" value="true"/>
+   </properties>
+  </object>
+  <object id="11" name="AkatsukiTower1" x="2432" y="160" width="96" height="128">
+   <properties>
+    <property name="Collidable" value="true"/>
+   </properties>
+  </object>
+  <object id="12" name="AkatsukiCenter" x="2816" y="160" width="96" height="128">
+   <properties>
+    <property name="Collidable" value="true"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>

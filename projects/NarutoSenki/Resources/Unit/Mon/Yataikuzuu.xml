@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+ <unit>
+   
+    <action name="Idle">
+	 <data>
+	    <p type="attackType">Yataikuzu</p>
+        <p type="attackValue">0</p>
+        <p type="attackRangeX">51</p>
+        <p type="attackRangeY">11</p>
+        <p type="cd">280</p>
+      </data>
+      <frame>
+        <f>QuanRen_Move_001</f>
+      </frame>
+    </action>
+   
+    <action name="Walk">
+      <frame>
+          <f>QuanRen_Move_001</f>
+      </frame>
+    </action>
+   
+    <action name="Hurt">
+      <frame>
+      </frame>
+    </action>
+   
+   <action name="AirHurt">
+     <frame>
+
+     </frame>
+   </action>
+   
+   <action name="KnockDown">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="Float">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="Dead">
+      <frame>
+          <f>QuanRen_Move_001</f>
+      </frame>
+    </action>
+   
+    <action name="nAttack">
+      <data>
+	    <p type="attackType">aAttack</p>
+        <p type="attackValue">500</p>
+        <p type="attackRangeX">48</p>
+        <p type="attackRangeY">32</p>
+        <p type="cd">0</p>
+      </data>
+      <frame>
+        <f>QuanRen_Move_001</f>
+        <f>QuanRen_Move_002</f>
+        <f>QuanRen_Move_003</f>
+        <f>QuanRen_Move_004</f>
+        <f>QuanRen_Move_005</f>
+        <f>QuanRen_Move_006</f>
+        <f>QuanRen_Move_007</f>
+        <f>QuanRen_Move_008</f>
+        <f>QuanRen_Move_009</f>
+        <f>QuanRen_Move_010</f>
+        <f>QuanRen_Move_011</f>
+        <f>QuanRen_Move_012</f>
+        <e type="setAttackBox">b_hit</e>
+        <f>QuanRen_Move_013</f>
+        <f>QuanRen_Move_014</f>
+        <f>QuanRen_Move_015</f>
+        <f>QuanRen_Move_016</f>
+        <f>QuanRen_Move_017</f>
+        <f>QuanRen_Move_018</f>
+        <f>QuanRen_Move_019</f>
+        <f>QuanRen_Move_020</f>
+        <f>QuanRen_Move_021</f>
+        <f>QuanRen_Move_022</f>
+        <f>QuanRen_Move_023</f>
+        <f>QuanRen_Move_024</f>
+        <f>QuanRen_Move_025</f>
+        <f>QuanRen_Move_026</f>
+        <f>QuanRen_Move_027</f>
+        <f>QuanRen_Move_028</f>
+        <f>QuanRen_Move_029</f>
+        <f>QuanRen_Move_030</f>
+        <f>QuanRen_Move_032</f>
+        <e type="setDetonation">0</e>
+      </frame>
+    </action>
+
+</unit>

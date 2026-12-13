@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+ <unit>
+   
+    <action name="Idle">
+   <data>
+      <p type="attackType">DeidaraBom</p>
+        <p type="attackValue">0</p>
+        <p type="attackRangeX">51</p>
+        <p type="attackRangeY">11</p>
+        <p type="cd">224</p>
+      </data>
+      <frame>
+        <f>Blank</f>
+      </frame>
+    </action>
+   
+    <action name="Walk">
+      <frame>
+          <f>Blank</f>
+      </frame>
+    </action>
+   
+    <action name="Hurt">
+      <frame>
+      </frame>
+    </action>
+   
+   <action name="AirHurt">
+     <frame>
+
+     </frame>
+   </action>
+   
+   <action name="KnockDown">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="Float">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="Dead">
+      <frame>
+          <f>Blank</f>
+      </frame>
+    </action>
+   
+    <action name="nAttack">
+      <data>
+      <p type="attackType">aAttack</p>
+        <p type="attackValue">55</p>
+        <p type="attackRangeX">128</p>
+        <p type="attackRangeY">128</p>
+        <p type="cd">0</p>
+      </data>
+      <frame>
+        <f>Kodoku_01</f>
+         <e type="setDelay">10</e>
+         <e type="setAttackBox">a_hit</e>
+        <f>Kodoku_02</f>
+         <e type="setDelay">10</e>
+         <e type="setAttackBox">a_hit</e>
+        <f>Kodoku_03</f>
+         <e type="setDelay">10</e>
+         <e type="setAttackBox">a_hit</e>
+        <f>Kodoku_01</f>
+         <e type="setDelay">10</e>
+         <e type="setAttackBox">a_hit</e>
+        <f>Kodoku_02</f>
+         <e type="setDelay">10</e>
+         <e type="setAttackBox">a_hit</e>
+        <f>Kodoku_03</f>
+         <e type="setDelay">10</e>
+         <e type="setAttackBox">a_hit</e>
+          <f>Kodoku_01</f>
+         <e type="setDelay">10</e>
+         <e type="setAttackBox">a_hit</e>
+        <f>Kodoku_02</f>
+         <e type="setDelay">10</e>
+         <e type="setAttackBox">a_hit</e>
+        <f>Kodoku_03</f>
+         <e type="setDelay">10</e>
+         <e type="setAttackBox">a_hit</e>
+          <f>Kodoku_01</f>
+         <e type="setDelay">10</e>
+         <e type="setAttackBox">a_hit</e>
+        <f>Kodoku_02</f>
+         <e type="setDelay">10</e>
+         <e type="setAttackBox">a_hit</e>
+        <f>Kodoku_03</f>
+         <e type="setDelay">10</e>
+         <e type="setAttackBox">a_hit</e>
+          <f>Kodoku_01</f>
+         <e type="setDelay">10</e>
+         <e type="setAttackBox">a_hit</e>
+        <f>Kodoku_02</f>
+         <e type="setDelay">10</e>
+         <e type="setAttackBox">a_hit</e>
+        <f>Kodoku_03</f>
+         <e type="setDelay">10</e>
+         <e type="setAttackBox">a_hit</e>
+          <f>Kodoku_01</f>
+         <e type="setDelay">10</e>
+         <e type="setAttackBox">a_hit</e>
+        <f>Kodoku_02</f>
+         <e type="setDelay">10</e>
+         <e type="setAttackBox">a_hit</e>
+        <f>Kodoku_03</f>
+         <e type="setDelay">10</e>
+         <e type="setAttackBox">a_hit</e>
+          <f>Kodoku_01</f>
+         <e type="setDelay">10</e>
+         <e type="setAttackBox">a_hit</e>
+        <f>Kodoku_02</f>
+         <e type="setDelay">10</e>
+         <e type="setAttackBox">a_hit</e>
+        <f>Kodoku_03</f>
+         <e type="setDelay">10</e>
+         <e type="setAttackBox">a_hit</e>
+          <f>Kodoku_01</f>
+         <e type="setDelay">10</e>
+         <e type="setAttackBox">a_hit</e>
+        <f>Kodoku_02</f>
+         <e type="setDelay">10</e>
+         <e type="setAttackBox">a_hit</e>
+        <f>Kodoku_03</f>
+         <e type="setDelay">10</e>
+         <e type="setAttackBox">a_hit</e>
+          <f>Kodoku_01</f>
+         <e type="setDelay">10</e>
+         <e type="setAttackBox">a_hit</e>
+        <f>Kodoku_02</f>
+         <e type="setDelay">10</e>
+         <e type="setAttackBox">a_hit</e>
+        <f>Kodoku_03</f>
+         <e type="setDelay">10</e>
+         <e type="setAttackBox">a_hit</e>
+          <f>Kodoku_01</f>
+         <e type="setDelay">10</e>
+         <e type="setAttackBox">a_hit</e>
+        <f>Kodoku_02</f>
+         <e type="setDelay">10</e>
+         <e type="setAttackBox">a_hit</e>
+        <f>Kodoku_03</f>       
+        <e type="setDetonation">0</e>
+      </frame>
+    </action>
+
+</unit>

@@ -1,0 +1,64 @@
+name: Build Mobile (APK & IPA)
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+      - master
+      - mobile-build
+
+jobs:
+  build-android:
+    name: Build Android APK
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Android SDK & NDK r25c
+        uses: android-actions/setup-android@v3
+
+      - name: Install Android NDK r25c and SDK 34
+        run: |
+          sdkmanager "platforms;android-34" "build-tools;34.0.0" "ndk;25.2.9519653"
+
+      - name: Build Release APK
+        working-directory: projects/NarutoSenki/proj.android-studio
+        env:
+          ANDROID_NDK_HOME: ${{ env.ANDROID_SDK_ROOT }}/ndk/25.2.9519653
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleRelease --no-daemon
+
+      - name: Upload NarutoSenki-VN.apk
+        uses: actions/upload-artifact@v4
+        with:
+          name: NarutoSenki-VN-APK
+          path: projects/NarutoSenki/proj.android-studio/app/build/outputs/apk/release/*.apk
+
+  build-ios:
+    name: Build iOS IPA (Unsigned ARM64)
+    runs-on: macos-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install ffmpeg for iOS MP3 audio conversion
+        run: brew install ffmpeg
+
+      - name: Build NarutoSenki-VN.ipa
+        run: |
+          python3 projects/NarutoSenki/proj.ios/build_ios.py
+
+      - name: Upload NarutoSenki-VN.ipa
+        uses: actions/upload-artifact@v4
+        with:
+          name: NarutoSenki-VN-IPA
+          path: projects/NarutoSenki/proj.ios/build_ios/NarutoSenki-VN.ipa

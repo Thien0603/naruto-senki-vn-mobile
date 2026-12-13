@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+ <unit>
+   
+    <action name="Idle">
+	 <data>
+	    <p type="attackType">C3</p>
+        <p type="attackValue">0</p>
+        <p type="attackRangeX">51</p>
+        <p type="attackRangeY">11</p>
+        <p type="cd">224</p>
+      </data>
+      <frame>
+          <f>Gaara_Skill04_01</f>
+          <f>Gaara_Skill04_02</f>
+          <f>Gaara_Skill04_03</f>
+      </frame>
+    </action>
+   
+    <action name="Walk">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="Hurt">
+      <frame>
+      </frame>
+    </action>
+   
+   <action name="AirHurt">
+     <frame>
+
+     </frame>
+   </action>
+   
+   <action name="KnockDown">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="Float">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="Dead">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="nAttack">
+      <data>
+	    <p type="attackType">aAttack</p>
+        <p type="attackValue">200</p>
+        <p type="attackRangeX">48</p>
+        <p type="attackRangeY">48</p>
+        <p type="cd">0</p>
+      </data>
+      <frame>
+          <f>Gaara_Skill04_14</f>
+        <e type="setAttackBox">s_hit</e>
+          <f>Gaara_Skill04_14</f>
+        <e type="setAttackBox">s_hit</e>
+          <f>Gaara_Skill04_14</f>
+        <e type="setAttackBox">s_hit</e>
+          <f>Gaara_Skill04_14</f>
+        <e type="setAttackBox">s_hit</e>
+          <f>Gaara_Skill04_14</f>
+        <e type="setAttackBox">s_hit</e>
+          <f>Gaara_Skill04_14</f>
+        <e type="setAttackBox">s_hit</e>
+          <f>Gaara_Skill04_14</f>
+        <e type="setAttackBox">s_hit</e>
+          <f>Gaara_Skill04_14</f>
+        <e type="setAttackBox">s_hit</e>
+          <f>Gaara_Skill04_15</f>
+        <e type="setAttackBox">s_hit</e>
+          <f>Gaara_Skill04_16</f>
+        <e type="setAttackBox">s_hit</e>
+          <f>Gaara_Skill04_17</f>
+        <e type="setAttackBox">s_hit</e>
+          <f>Gaara_Skill04_18</f>
+        <e type="setAttackBox">s_hit</e>
+          <f>Gaara_Skill04_19</f>
+        <e type="setAttackBox">s_hit</e>
+          <f>Gaara_Skill04_20</f>
+        <e type="setAttackBox">s_hit</e>
+          <f>Gaara_Skill04_21</f>
+        <e type="setAttackBox">s_hit</e>
+          <f>Gaara_Skill04_22</f>
+        <e type="setAttackBox">s_hit</e>
+          <f>Gaara_Skill04_23</f>
+        <e type="setAttackBox">s_hit</e>
+        <e type="setDetonation">0</e>
+      </frame>
+    </action>
+
+</unit>

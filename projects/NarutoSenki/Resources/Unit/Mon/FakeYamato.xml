@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+ <unit>
+   
+    <action name="Idle">
+	 <data>
+	    <p type="attackType">Kisame</p>
+        <p type="attackValue">0</p>
+        <p type="attackRangeX">51</p>
+        <p type="attackRangeY">11</p>
+        <p type="cd">224</p>
+      </data>
+      <frame>
+        <f>Yamato_Idle_001</f>
+        <f>Yamato_Idle_002</f>
+        <f>Yamato_Idle_003</f>
+        <f>Yamato_Idle_004</f>
+        <f>Yamato_Idle_001</f>
+        <f>Yamato_Idle_002</f>
+        <f>Yamato_Idle_003</f>
+        <f>Yamato_Idle_004</f>
+        <f>Yamato_Idle_001</f>
+        <f>Yamato_Idle_002</f>
+        <f>Yamato_Idle_003</f>
+        <f>Yamato_Idle_004</f>
+        <e type="setDetonation">0</e>
+        <e type="setSkillEffect">smk</e>
+      </frame>
+    </action>
+   
+    <action name="Walk">
+      <frame>
+          <f>Yamato_Walk_01</f>
+          <f>Yamato_Walk_02</f>
+          <f>Yamato_Walk_03</f>
+          <f>Yamato_Walk_04</f>
+          <f>Yamato_Walk_05</f>
+          <f>Yamato_Walk_06</f>
+      </frame>
+    </action>
+   
+    <action name="Hurt">
+      <frame>
+      </frame>
+    </action>
+   
+   <action name="AirHurt">
+     <frame>
+
+     </frame>
+   </action>
+   
+   <action name="KnockDown">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="Float">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="Dead">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="nAttack">
+      <data>
+	    <p type="attackType">aAttack</p>
+        <p type="attackValue">100</p>
+        <p type="attackRangeX">128</p>
+        <p type="attackRangeY">64</p>
+        <p type="cd">0</p>
+      </data>
+      <frame>
+        <f>YamatoMokuton01</f>
+        <e type="setSound">Audio/Yamato/Yamato_NAttack2.ogg</e>
+        <e type="setDelay">11</e>
+         <e type="setAttackBox">s_hit</e>
+        <f>YamatoMokuton02</f>
+         <e type="setSound">Audio/Effect/mokuton.ogg</e>
+        <e type="setDelay">1</e>
+         <e type="setAttackBox">s_hit</e>
+        <f>YamatoMokuton03</f>
+        <e type="setDelay">1</e>
+         <e type="setAttackBox">s_hit</e>
+        <f>YamatoMokuton04</f>
+        <e type="setDelay">1</e>
+         <e type="setAttackBox">s_hit</e>
+        <f>YamatoMokuton05</f>
+        <e type="setDelay">100</e>
+        <f>YamatoMokuton05</f>
+         <e type="setAttackBox">ac_hit</e>
+        <f>YamatoMokuton04</f>
+        <e type="setSound">Audio/Effect/mokuton.ogg</e>
+         <e type="setAttackBox">ac_hit</e>
+        <f>YamatoMokuton03</f>
+         <e type="setAttackBox">ac_hit</e>
+        <f>YamatoMokuton02</f>
+        <f>YamatoMokuton01</f>       
+        <e type="setDetonation">0</e>
+      </frame>
+    </action>
+
+</unit>

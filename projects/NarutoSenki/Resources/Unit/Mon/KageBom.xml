@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+ <unit>
+   
+    <action name="Idle">
+	 <data>
+	    <p type="attackType">KageBom</p>
+        <p type="attackValue">0</p>
+        <p type="attackRangeX">29</p>
+        <p type="attackRangeY">15</p>
+        <p type="cd">224</p>
+      </data>
+      <frame>
+        <f>KageBom_Move_01</f>
+      </frame>
+    </action>
+   
+    <action name="Walk">
+      <frame>
+        <f>KageBom_Move_01</f>
+      </frame>
+    </action>
+   
+    <action name="Hurt">
+      <frame>
+      </frame>
+    </action>
+   
+   <action name="AirHurt">
+     <frame>
+     </frame>
+   </action>
+   
+   <action name="KnockDown">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="Float">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="Dead">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="nAttack">
+      <data>
+	    <p type="attackType">aAttack</p>
+        <p type="attackValue">150</p>
+        <p type="attackRangeX">48</p>
+        <p type="attackRangeY">32</p>
+        <p type="cd">0</p>
+      </data>
+      <frame>
+          <f>KageBom_Move_01</f>
+          <e type="setAttackBox">ct_hit</e>
+          <f>KageBom_Move_02</f>
+          <f>KageBom_Move_03</f>
+          <f>KageBom_Move_04</f>
+          <f>KageBom_Move_05</f>
+          <f>KageBom_Move_06</f>
+          <f>KageBom_Move_07</f>
+          <f>KageBom_Move_08</f>
+          <f>KageBom_Move_09</f>
+          <f>KageBom_Move_10</f>
+          <e type="setAttackBox">ct_hit</e>
+          <f>KageBom_Move_11</f>
+          <f>KageBom_Move_12</f>
+          <f>KageBom_Move_13</f>
+          <f>KageBom_Move_14</f>
+          <f>KageBom_Move_15</f>
+          <f>KageBom_Move_16</f>
+          <f>KageBom_Move_17</f>
+          <f>KageBom_Move_18</f>
+          <f>KageBom_Move_19</f>
+          <f>KageBom_Move_20</f>
+          <f>KageBom_Move_21</f>
+          <f>KageBom_Move_22</f>
+          <f>KageBom_Move_23</f>
+          <e type="setAttackBox">f2_hit</e>
+          <f>KageBom_Move_24</f>
+          <f>KageBom_Move_25</f>
+          <f>KageBom_Move_26</f>
+          <e type="setAttackBox">c_hit</e>
+          <f>KageBom_Move_27</f>
+          <f>KageBom_Move_28</f>
+          <f>KageBom_Move_29</f>
+          <f>KageBom_Move_30</f>
+          <e type="setAttackBox">c_hit</e>
+          <f>KageBom_Move_31</f>
+          <f>KageBom_Move_32</f>
+          <f>KageBom_Move_33</f>
+          <f>KageBom_Move_34</f>
+          <e type="setAttackBox">c_hit</e>
+          <f>KageBom_Move_35</f>
+          <f>KageBom_Move_36</f>
+          <f>KageBom_Move_37</f>
+          <f>KageBom_Move_38</f>
+          <f>KageBom_Move_39</f>
+          <e type="setDelay">300</e>
+          <f>KageBom_Move_39</f>
+          <f>KageBom_Move_40</f>
+          <f>KageBom_Move_41</f>
+          <f>KageBom_Move_42</f>
+          <f>KageBom_Move_43</f>
+          <e type="setDetonation">0</e>
+      </frame>
+    </action>
+</unit>

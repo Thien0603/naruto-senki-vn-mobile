@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="utf-8"?>
+ <unit>
+   
+    <action name="Idle">
+	 <data>
+	    <p type="attackType">Kakashii</p>
+        <p type="attackValue">5500</p>
+        <p type="attackRangeX">29</p>
+        <p type="attackRangeY">75</p>
+        <p type="cd">224</p>
+      </data>
+      <frame>
+        <f>Kakashii_Idle_01</f>
+     </frame>
+    </action>
+   
+    <action name="Walk">
+      <frame>
+        <f>Kakashii_Walk_01</f>
+        <f>Kakashii_Walk_02</f>
+     <f>Kakashii_Walk_03</f>
+        <f>Kakashii_Walk_04</f>
+     <f>Kakashii_Walk_05</f>
+        <f>Kakashii_Walk_06</f>
+     </frame>
+    </action>
+   
+    <action name="Hurt">
+      <frame>
+        <e type="setMove">32</e>
+        <f>Kakashii_Hurt_01</f>
+        <f>Kakashii_Hurt_02</f>
+        <e type="setSound">Audio/Kakashii/Kakashii_hurt.ogg</e>
+      </frame>
+    </action>
+   
+   <action name="AirHurt">
+     <frame>
+         <f>Kakashii_AirHurt_01</f>
+     </frame>
+   </action>
+   
+   <action name="KnockDown">
+      <frame>
+          <f>Kakashii_KnockDown_01</f>
+          <e type="setDelay">10</e>
+          <f>Kakashii_KnockDown_02</f>
+          <e type="setDelay">60</e>
+          <f>Kakashii_KnockDown_03</f>
+          <f>Kakashii_KnockDown_04</f>
+          <f>Kakashii_KnockDown_05</f>
+          <f>Kakashii_KnockDown_06</f>
+      </frame>
+    </action>
+   
+    <action name="Float">
+      <frame>
+          <f>Kakashii_Float_01</f>
+          <e type="setDelay">10</e>
+          <f>Kakashii_Float_02</f>
+          <e type="setDelay">10</e>
+          <f>Kakashii_Float_03</f>
+      </frame>
+    </action>
+   
+    <action name="Dead">
+      <frame>
+          <f>Kakashii_KnockDown_01</f>
+          <f>Kakashii_KnockDown_02</f>
+          <f>Kakashii_KnockDown_03</f>
+          <f>Kakashii_KnockDown_04</f>
+          <e type="setSound">Audio/Kakashii/Kakashii_dead.ogg</e>
+      </frame>
+    </action>
+   
+    <action name="nAttack">
+      <data>
+	    <p type="attackType">nAttack</p>
+        <p type="attackValue">360</p>
+        <p type="attackRangeX">0</p>
+        <p type="attackRangeY">16</p>
+        <p type="cd">0</p>
+      </data>
+      <frame>
+        <f>Kakashii_NAttack_01</f>
+                <e type="setMove">8</e>
+        <f>Kakashii_NAttack_02</f>
+        <f>Kakashii_NAttack_03</f>
+        <e type="setSound">Audio/Effect/combo1.ogg</e>
+        <e type="setAttackBox">n_hit</e>
+        <f>Kakashii_NAttack_04</f>
+                <e type="setMove">8</e>
+        <f>Kakashii_NAttack_05</f>
+        <f>Kakashii_NAttack_06</f>
+        <e type="setMove">8</e>
+        <f>Kakashii_NAttack_07</f>
+        <e type="setSound">Audio/Effect/combo2.ogg</e>
+        <e type="setAttackBox">n_hit</e>
+        <f>Kakashii_NAttack_08</f>
+        <e type="setSound">Audio/Kakashii/Kakashii_combo.ogg</e>
+       
+      </frame>
+    </action>
+
+    <action name="skill01">
+        <data>
+		    <p type="attackType">cAttack</p>
+            <p type="attackValue">95</p>
+            <p type="attackRangeX">30</p>
+            <p type="attackRangeY">30</p>
+            <p type="cd">10</p>
+        </data>
+        <frame>
+            <f>Kakashii_Idle_01</f>
+            <f>Kakashii_Skill01_01</f>
+            <e type="setSound">Audio/Kakashii/Kakashii_skill1.ogg</e>
+            <e type="setMove">8</e>
+            <f>Kakashii_Skill01_02</f>
+            <e type="setAttackBox">f_hit</e>
+            <e type="setMove">18</e>
+            <f>Kakashii_Skill01_03</f>
+            <e type="setMove">18</e>
+            <f>Kakashii_Skill01_02</f>
+            <e type="setAttackBox">f_hit</e>
+            <e type="setMove">18</e>
+            <f>Kakashii_Skill01_03</f>
+            <e type="setMove">18</e>
+            <e type="setAttackBox">f_hit</e>
+            <f>Kakashii_Skill01_02</f>
+            <e type="setMove">18</e>
+            <f>Kakashii_Skill01_03</f>
+            <e type="setMove">18</e>
+            <f>Kakashii_Skill01_02</f>
+            <e type="setMove">18</e>
+            <e type="setAttackBox">f_hit</e>
+            <f>Kakashii_Skill01_03</f>
+            <e type="setMove">18</e>
+            <f>Kakashii_Skill01_04</f>
+            <f>Kakashii_Skill01_05</f>
+            <f>Kakashii_Skill01_06</f>
+            <f>Kakashii_Skill01_07</f>
+            <f>Kakashii_Skill01_08</f>
+            <f>Kakashii_Skill01_09</f>
+            <f>Kakashii_Skill01_10</f>
+            <e type="setSound">Audio/Kakashii/Kakashii_skill1_2.ogg</e>
+            <f>Kakashii_Skill01_11</f>
+            <e type="setAttackBox">n_hit</e>
+            <f>Kakashii_Skill01_12</f>
+            <e type="setAttackBox">n_hit</e>
+            <f>Kakashii_Skill01_13</f>
+            <e type="setAttackBox">n_hit</e>
+            <f>Kakashii_Skill01_14</f>
+            <e type="setAttackBox">n_hit</e>
+            <f>Kakashii_Skill01_15</f>
+            <e type="setAttackBox">n_hit</e>
+            <f>Kakashii_Skill01_15</f>
+            <e type="setAttackBox">n_hit</e>
+            <f>Kakashii_Skill01_14</f>
+            <e type="setAttackBox">n_hit</e>
+            <f>Kakashii_Skill01_13</f>
+            <e type="setAttackBox">n_hit</e>
+            <f>Kakashii_Skill01_12</f>
+            <e type="setAttackBox">n_hit</e>
+            <f>Kakashii_Skill01_11</f>
+            <e type="setAttackBox">n_hit</e>
+            <f>Kakashii_Skill01_16</f>
+            <f>Kakashii_Skill01_17</f>
+        </frame>
+    </action>
+
+    <action name="skill02">
+        <data>
+          <p type="attackType">aAttack</p>
+          <p type="attackValue">221</p>
+          <p type="attackRangeX">36</p>
+          <p type="attackRangeY">32</p>
+          <p type="cd">15</p>
+        </data>
+        <frame>
+        <f>Kakashii_Skill03_01</f>
+        <f>Kakashii_Skill03_02</f>
+        <f>Kakashii_Skill04_16</f>
+        <e type="setSound">Audio/Kakashii/Kakashii_skill3.ogg</e>
+        <e type="setAttackBox">n_hit</e>
+        <f>Kakashii_Skill04_17</f>
+        <e type="setAttackBox">n_hit</e>
+        <f>Kakashii_Skill04_18</f>
+        <e type="setAttackBox">n_hit</e>
+        <f>Kakashii_Skill04_19</f>
+        <e type="setAttackBox">n_hit</e>
+        <f>Kakashii_Skill04_20</f>
+        <e type="setAttackBox">n_hit</e>
+        <f>Kakashii_Skill04_21</f>
+        <e type="setAttackBox">n_hit</e>
+        <f>Kakashii_Skill04_22</f>
+        </frame>
+    </action>
+
+    <action name="skill03">
+        <data>
+			<p type="attackType">cAttack</p>
+         <p type="attackValue">253</p>
+         <p type="attackRangeX">30</p>
+         <p type="attackRangeY">30</p>
+         <p type="cd">25</p>
+        </data>
+        <frame>
+        <f>Kakashii_Skill02_01</f>
+        <f>Kakashii_Skill02_02</f>
+        <f>Kakashii_Skill02_03</f>
+        <e type="setSound">Audio/Kakashii/Kakashii_skill2.ogg</e>
+        <f>Kakashii_Skill02_04</f>
+        <f>Kakashii_Skill02_05</f>
+        <e type="setAttackBox">n_hit</e>
+        <f>Kakashii_Skill02_06</f>       
+        <e type="setAttackBox">n_hit</e>
+        <f>Kakashii_Skill02_07</f>
+        <e type="setSound">Audio/Kakashii/Kakashii_skill2.ogg</e>
+        <e type="setAttackBox">n_hit</e>
+        <f>Kakashii_Skill02_08</f>
+        <e type="setAttackBox">n_hit</e>
+        <f>Kakashii_Skill02_09</f>                                  
+        <e type="setAttackBox">n_hit</e>
+        <f>Kakashii_Skill02_10</f>
+        <e type="setAttackBox">n_hit</e>
+        <f>Kakashii_Skill02_11</f>
+        <e type="setAttackBox">n_hit</e>
+        <f>Kakashii_Skill02_12</f>
+        </frame>
+    </action>
+
+   <action name="skill04">
+     <data>
+       <p type="attackType">aAttack</p>
+       <p type="attackValue">442</p>
+       <p type="attackRangeX">64</p>
+       <p type="attackRangeY">32</p>
+       <p type="cd">15</p>
+     </data>
+     <frame>
+         <f>Kakashii_Skill03_01</f>
+         <f>Kakashii_Skill03_02</f>
+         <e type="setSound">Audio/Effect/ougis.ogg</e>
+         <f>Kakashii_Skill04_01</f>
+         <f>Kakashii_Skill04_02</f>
+         <f>Kakashii_Skill04_03</f>
+         <f>Kakashii_Skill04_04</f>
+         <e type="setAttackBox">o_hit</e> 
+         <f>Kakashii_Skill04_05</f>
+         <e type="setAttackBox">c_hit</e>
+         <e type="setDelay">10</e>
+         <f>Kakashii_Skill04_06</f>
+         <e type="setAttackBox">c_hit</e>
+         <f>Kakashii_Skill04_07</f>
+         <e type="setDelay">10</e>
+         <e type="setAttackBox">bl_hit</e>
+         <f>Kakashii_Skill04_08</f>
+         <e type="setAttackBox">fb_hit</e>
+         <f>Kakashii_Skill04_09</f>
+         <e type="setDelay">10</e>
+         <f>Kakashii_Skill04_10</f>
+         <f>Kakashii_Skill04_11</f>
+         <e type="setDelay">10</e>
+         <e type="setSound">Audio/Kakashii/Kakashii_skill4.ogg</e>
+         <f>Kakashii_Skill04_12</f>
+         <e type="setAttackBox">ac_hit</e>
+         <f>Kakashii_Skill04_13</f>
+         <e type="setAttackBox">ac_hit</e>
+         <f>Kakashii_Skill04_14</f>
+         <e type="setAttackBox">ac_hit</e>
+         <f>Kakashii_Skill04_15</f>
+         <e type="setDelay">10</e>
+   
+           </frame>
+   </action>
+
+    <action name="skill05">
+        <data>
+        <p type="attackType">aAttack</p>
+        <p type="attackValue">523</p>
+        <p type="attackRangeX">32</p>
+        <p type="attackRangeY">48</p>
+        <p type="cd">1</p>
+        </data>
+        <frame>
+         <f>Kakashii_Skill05_01</f>
+         <e type="setSound">Audio/Effect/ougis.ogg</e>
+         <f>Kakashii_Skill05_02</f>
+         <e type="setSound">Audio/Kakashii/Kakashii_skill5_5.ogg</e>
+         <f>Kakashii_Skill05_03</f>
+         <e type="setBullet">Kunai</e>  
+         <f>Kakashii_Skill05_03</f>
+         <f>Kakashii_Skill05_03</f>
+         <f>Kakashii_Skill05_04</f>
+         <e type="setCommand">setInvincible</e>
+         <f>Kakashii_Skill05_05</f>
+         <f>Kakashii_Skill05_06</f>
+         <e type="setOugis">10</e>
+         <f>Kakashii_Skill05_07</f>
+         <e type="setAttackBox">c_hit</e>
+         <e type="setSound">Audio/Kakashii/Kakashii_skill5_3.ogg</e>
+         <f>Kakashii_Skill05_08</f>
+         <f>Kakashii_Skill05_09</f>
+         <e type="setSound">Audio/Kakashii/Kakashii_skill5_4.ogg</e>
+         <e type="setAttackBox">c_hit</e>
+         <f>Kakashii_Skill05_10</f> 
+         <f>Kakashii_Skill05_11</f>
+         <e type="setAttackBox">c_hit</e>
+         <f>Kakashii_Skill05_12</f>
+         <e type="setAttackBox">c_hit</e>
+         <f>Kakashii_Skill05_13</f>
+         <e type="setDelay">10</e>
+         <e type="setAttackBox">c_hit</e>
+         <f>Kakashii_Skill05_14</f>
+         <e type="setDelay">10</e>
+         <f>Kakashii_Skill05_15</f>
+         <f>Kakashii_Skill05_16</f>
+         <e type="setBullet">KamuiShuriken</e>
+         <f>Kakashii_Skill03_01</f>
+         <f>Kakashii_Skill03_02</f>
+         <e type="setSound">Audio/Kakashii/Kakashii_skill5.ogg</e>
+         <e type="setSkillEffect">sharingan2</e>
+         <e type="setSound">Audio/Effect/srg2.ogg</e>
+         <e type="setMon">Shenwei</e>   
+         <e type="setCommand">reInvincible</e>
+        </frame>
+
+    </action>
+    <action name="skill06">
+        <frame></frame>
+    </action>
+    <action name="skill07">
+        <frame></frame>
+    </action>
+    <action name="skill08">
+        <frame></frame>
+    </action>
+    <action name="skill09">
+        <frame></frame>
+    </action>
+    <action name="skill10">
+        <data>
+            <p type="attackType">aAttack</p>
+            <p type="attackValue">660</p>
+            <p type="attackRangeX">16</p>
+            <p type="attackRangeY">32</p>
+            <p type="cd">10</p>
+        </data>
+        <frame>
+
+        </frame>
+    </action>
+
+    <action name="skill11">
+        <data>
+            <p type="attackType">summon</p>
+            <p type="attackValue">0</p>
+            <p type="attackRangeX">0</p>
+            <p type="attackRangeY">0</p>
+            <p type="cd">15</p>
+        </data>
+        <frame>
+   
+        </frame>
+
+    </action>
+    <action name="skill12">
+        <data>
+            <p type="attackType">idle</p>
+            <p type="attackValue">0</p>
+            <p type="attackRangeX">0</p>
+            <p type="attackRangeY">0</p>
+            <p type="cd">0</p>
+        </data>
+        <frame>
+
+        </frame>
+
+
+    </action>
+   
+   
+</unit>

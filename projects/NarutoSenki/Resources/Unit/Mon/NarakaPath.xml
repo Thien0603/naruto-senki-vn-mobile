@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+ <unit>
+   
+    <action name="Idle">
+	 <data>
+	    <p type="attackType">Saso</p>
+        <p type="attackValue">0</p>
+        <p type="attackRangeX">66</p>
+        <p type="attackRangeY">75</p>
+        <p type="cd">224</p>
+      </data>
+      <frame>
+          <f>Pain_Skill07_01</f>
+          <f>Pain_Skill07_02</f>
+          <f>Pain_Skill07_03</f>
+      </frame>
+    </action>
+   
+    <action name="Walk">
+      <frame>
+          <f>Pain_Skill07_12</f>
+          <f>Pain_Skill07_13</f>
+          <f>Pain_Skill07_14</f>
+          <f>Pain_Skill07_15</f>
+      </frame>
+    </action>
+   
+    <action name="Hurt">
+      <frame>
+      </frame>
+    </action>
+   
+   <action name="AirHurt">
+     <frame>
+       
+     </frame>
+   </action>
+   
+   <action name="KnockDown">
+      <frame>
+
+      </frame>
+    </action>
+   
+    <action name="Float">
+      <frame>
+     
+      </frame>
+    </action>
+   
+    <action name="Dead">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="nAttack">
+      <data>
+	    <p type="attackType">aAttack</p>
+        <p type="attackValue">100</p>
+        <p type="attackRangeX">32</p>
+        <p type="attackRangeY">32</p>
+        <p type="cd">0</p>
+      </data>
+      <frame>
+       <f>Pain_Skill07_04</f>
+          <f>Pain_Skill07_05</f>
+        <e type="setAttackBox">c_hit</e>
+          <f>Pain_Skill07_06</f>
+          <f>Pain_Skill07_07</f>
+        <e type="setAttackBox">a_hit</e>
+          <f>Pain_Skill07_08</f>
+          <f>Pain_Skill07_09</f>
+        <e type="setAttackBox">l_hit</e>
+          <f>Pain_Skill07_10</f>
+          <f>Pain_Skill07_11</f>
+        <e type="setAttackBox">a_hit</e>
+          <f>Pain_Skill07_16</f>
+          <f>Pain_Skill07_17</f>
+          <f>Pain_Skill07_18</f>
+          <f>Pain_Skill07_19</f>
+          <f>Pain_Skill07_20</f>
+        <e type="setAttackBox">l_hit</e>
+          <f>Pain_Skill07_21</f>
+          <f>Pain_Skill07_22</f>
+          <f>Pain_Skill07_23</f>
+        <e type="setAttackBox">n_hit</e>
+          <f>Pain_Skill07_24</f>
+          <f>Pain_Skill07_25</f>
+          <f>Pain_Skill07_26</f>
+          <f>Pain_Skill07_27</f>
+          <f>Pain_Skill07_28</f>
+        <e type="setAttackBox">n_hit</e>
+          <f>Pain_Skill07_29</f>
+      <e type="setDetonation">0</e>
+      </frame>
+    </action>
+
+   
+</unit>

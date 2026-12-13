@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+ <unit>
+ 
+ <action name="Idle">
+      <data>
+        <p type="attackType">Tower</p>
+        <p type="attackValue">55000</p>
+        <p type="attackRangeX">102</p>
+        <p type="attackRangeY">100</p>
+        <p type="cd">0</p>
+      </data>
+      <frame>
+        <f>Tower_01</f>
+        <f>Tower_02</f>
+        <f>Tower_03</f>
+        <f>Tower_04</f>
+        <f>Tower_05</f>
+        <f>Tower_06</f>
+        <f>Tower_07</f>
+        <f>Tower_08</f>
+        <f>Tower_09</f>
+        <f>Tower_10</f>
+        <f>Tower_09</f>
+        <f>Tower_08</f>
+        <f>Tower_07</f>
+        <f>Tower_06</f>
+        <f>Tower_05</f>
+        <f>Tower_04</f>
+        <f>Tower_03</f>
+        <f>Tower_02</f>
+        <f>Tower_01</f>
+      </frame>
+    </action>
+   
+    <action name="Walk">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="Hurt">
+      <frame>
+
+      </frame>
+    </action>
+   
+   <action name="AirHurt">
+     <frame></frame>
+   </action>
+   
+   <action name="KnockDown">
+      <frame></frame>
+    </action>
+   
+    <action name="Float">
+      <frame></frame>
+    </action>
+   
+    <action name="Dead">
+      <frame>
+        <f>Tower_Dead_10</f>
+        <f>Tower_Dead_09</f>
+        <f>Tower_Dead_08</f>
+        <f>Tower_Dead_07</f>
+        <e type="setSound">Audio/Effect/pup.ogg</e>
+        <f>Tower_Dead_06</f>
+        <f>Tower_Dead_05</f>
+        <f>Tower_Dead_04</f>
+        <f>Tower_Dead_03</f>
+        <f>Tower_Dead_02</f>
+        <f>Tower_Dead_01</f>
+      </frame>
+    </action>
+
+</unit>        

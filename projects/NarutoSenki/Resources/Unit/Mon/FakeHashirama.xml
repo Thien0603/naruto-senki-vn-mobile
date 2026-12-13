@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+ <unit>
+   
+    <action name="Idle">
+	 <data>
+	    <p type="attackType">Hashirama</p>
+        <p type="attackValue">0</p>
+        <p type="attackRangeX">51</p>
+        <p type="attackRangeY">11</p>
+        <p type="cd">224</p>
+      </data>
+      <frame>
+      	<e type="setDelay">0</e>
+      </frame>
+    </action>
+   
+    <action name="Walk">
+      <frame>
+      	<e type="setCommand">findTarget</e>
+<e type="setCommand">setTransport</e>
+      </frame>
+    </action>
+   
+    <action name="Hurt">
+      <frame>
+      </frame>
+    </action>
+   
+   <action name="AirHurt">
+     <frame>
+
+     </frame>
+   </action>
+   
+   <action name="KnockDown">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="Float">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="Dead">
+      <frame>
+        <f>Hashirama_F1_01</f>
+      </frame>
+    </action>
+   
+    <action name="nAttack">
+      <data>
+	    <p type="attackType">cAttack</p>
+        <p type="attackValue">158</p>
+        <p type="attackRangeX">98</p>
+        <p type="attackRangeY">48</p>
+        <p type="cd">0</p>
+      </data>
+      <frame>
+            <f>Hashirama_Skill03_01</f>
+        <e type="setSound">Audio/Hashirama/Chokai-Kotan.ogg</e>
+            <f>Hashirama_Skill03_02</f>
+            <e type="setSound">Audio/Hashirama/Effect_Skill01.ogg</e>
+        <e type="setAttackBox">ab_hit</e>
+            <f>Hashirama_Skill03_03</f>
+        <e type="setAttackBox">ab_hit</e>
+            <f>Hashirama_Skill03_04</f>
+            <e type="setSound">Audio/Hashirama/Effect_Skill01.ogg</e>
+        <e type="setAttackBox">c_hit</e>
+            <f>Hashirama_Skill03_05</f>
+        <e type="setAttackBox">ab_hit</e>
+            <f>Hashirama_Skill03_06</f>
+            <e type="setSound">Audio/Hashirama/Effect_Skill01.ogg</e>
+        <e type="setAttackBox">c_hit</e>
+            <f>Hashirama_Skill03_07</f>
+        <e type="setAttackBox">ab_hit</e>
+            <f>Hashirama_Skill03_08</f>
+            <e type="setSound">Audio/Hashirama/Effect_Skill01.ogg</e>
+        <e type="setAttackBox">c_hit</e>
+        <f>Hashirama_Skill03_09</f>
+        <e type="setAttackBox">ab_hit</e>
+        <f>Hashirama_Skill03_10</f>
+        <e type="setSound">Audio/Hashirama/Effect_Skill01.ogg</e>
+        <e type="setAttackBox">o2_hit</e>
+        <e type="setDelay">300</e>
+        <e type="setSound">Audio/Hashirama/Effect_Skill01.ogg</e>
+        <f>Hashirama_Skill03_10</f>
+        <e type="setAttackBox">ab_hit</e>
+        <f>Hashirama_Skill03_09</f>
+        <e type="setAttackBox">o2_hit</e>
+        <f>Hashirama_Skill03_08</f>
+        <e type="setAttackBox">ab_hit</e>
+        <f>Hashirama_Skill03_07</f>
+        <e type="setSound">Audio/Hashirama/Effect_Skill01.ogg</e>
+        <e type="setAttackBox">c_hit</e>
+        <f>Hashirama_Skill03_06</f>
+        <e type="setAttackBox">c_hit</e>
+        <f>Hashirama_Skill03_05</f>
+        <e type="setSound">Audio/Hashirama/Effect_Skill01.ogg</e>
+        <e type="setAttackBox">c_hit</e>
+        <f>Hashirama_Skill03_04</f>
+        <e type="setAttackBox">ac_hit</e>
+        <f>Hashirama_Skill03_03</f>
+        <e type="setAttackBox">ac_hit</e>
+        <e type="setSound">Audio/Hashirama/Effect_Skill01.ogg</e>
+        <f>Hashirama_Skill03_02</f>
+        <e type="setAttackBox">ac_hit</e>
+        <f>Hashirama_Skill03_01</f>
+        <e type="setAttackBox">ab_hit</e>
+        <e type="setSound">Audio/Hashirama/Effect_Skill01.ogg</e>
+        <e type="setDetonation">0</e>
+      </frame>
+    </action>
+
+</unit>

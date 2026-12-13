@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+ <unit>
+   
+   	<action name="Idle">
+		<data>
+			<p type="attackType">RikudoNaruto</p>
+			<p type="attackValue">0</p>
+			<p type="attackRangeX">63</p>
+			<p type="attackRangeY">80</p>
+			<p type="cd">224</p>
+		</data>
+		<frame>
+			<f>RikudoNaruto_Idle_001</f>
+			<f>RikudoNaruto_Idle_002</f>
+			<f>RikudoNaruto_Idle_003</f>
+			<f>RikudoNaruto_Idle_004</f>
+		</frame>
+	</action>
+
+	<action name="Walk">
+		<frame>
+			<f>RikudoNaruto_Walk_01</f>
+			<f>RikudoNaruto_Walk_02</f>
+			<f>RikudoNaruto_Walk_03</f>
+			<f>RikudoNaruto_Walk_04</f>
+			<f>RikudoNaruto_Walk_05</f>
+			<f>RikudoNaruto_Walk_06</f>
+		</frame>
+	</action>
+   
+    <action name="Hurt">
+      <frame>
+      </frame>
+    </action>
+   
+   <action name="AirHurt">
+     <frame>
+
+     </frame>
+   </action>
+   
+   <action name="KnockDown">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="Float">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="Dead">
+      <frame>       
+      </frame>
+    </action>
+   
+    <action name="nAttack">
+      <data>
+	    <p type="attackType">cAttack</p>
+        <p type="attackValue">428</p>
+        <p type="attackRangeX">98</p>
+        <p type="attackRangeY">48</p>
+        <p type="cd">0</p>
+      </data>
+      <frame>
+           <e type="setSound">Audio/Effect/rasen.ogg</e>
+			<f>RikudoNaruto_Skill10_01</f>
+			<f>RikudoNaruto_Skill10_02</f>
+			<e type="setAttackBox">c_hit</e>
+			<f>RikudoNaruto_Skill10_03</f>
+			<f>RikudoNaruto_Skill10_04</f>
+			<e type="setSound">Audio/RikudoNaruto/RikudoNaruto_skill2.ogg</e>
+			<e type="setAttackBox">f_hit</e>
+			<e type="setDSound">Audio/Effect/damage_o2.ogg</e>
+			<f>RikudoNaruto_Skill10_05</f>
+			<f>RikudoNaruto_Skill10_06</f>
+			<e type="setAttackBox">ac_hit</e>
+			<e type="setDSound">Audio/Effect/damage_rasen.ogg</e>
+			<f>RikudoNaruto_Skill10_07</f>
+			<f>RikudoNaruto_Skill10_08</f>
+			<e type="setAttackBox">ac_hit</e>
+			<e type="setDSound">Audio/Effect/damage_rasen.ogg</e>
+        <e type="setDetonation">0</e>
+      </frame>
+    </action>
+
+</unit>

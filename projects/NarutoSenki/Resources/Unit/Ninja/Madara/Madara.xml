@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="utf-8"?>
+ <unit>
+   
+    <action name="Idle">
+	 <data>
+	    <p type="attackType">Madara</p>
+        <p type="attackValue">5500</p>
+        <p type="attackRangeX">47</p>
+        <p type="attackRangeY">78</p>
+        <p type="cd">224</p>
+      </data>
+      <frame>
+        <f>Madara_Idle_01</f>
+        <f>Madara_Idle_02</f>
+        <f>Madara_Idle_03</f>
+        <f>Madara_Idle_04</f>
+        <f>Madara_Idle_01</f>
+        <f>Madara_Idle_02</f>
+        <f>Madara_Idle_03</f>
+        <f>Madara_Idle_04</f>       
+      </frame>
+    </action>
+   
+    <action name="Walk">
+      <frame>
+        <f>Madara_Walk_01</f>
+        <f>Madara_Walk_02</f>
+        <f>Madara_Walk_03</f>
+        <f>Madara_Walk_04</f>
+        <f>Madara_Walk_05</f>
+        <f>Madara_Walk_06</f>
+      </frame>
+    </action>
+   
+    <action name="Hurt">
+      <frame>
+        <e type="setMove">32</e>
+        <f>Madara_Hurt_01</f>
+        <f>Madara_Hurt_02</f>
+<e type="setSound">Audio/斑/受伤.ogg</e>
+      </frame>
+    </action>
+   
+   <action name="AirHurt">
+     <frame>
+        <f>Madara_AirHurt_01</f>
+     </frame>
+   </action>
+   
+   <action name="KnockDown">
+      <frame>
+          <f>Madara_KnockDown_01</f>
+          <e type="setDelay">10</e>
+          <f>Madara_KnockDown_02</f>
+          <e type="setDelay">60</e>
+          <f>Madara_KnockDown_03</f>
+          <f>Madara_KnockDown_04</f>
+          <f>Madara_Skill03_01</f>
+<e type="setSound">Audio/斑/宇智波反弹.ogg</e>
+          <f>Madara_Skill03_02</f>
+          <f>Madara_Skill03_03</f>
+
+          <f>Madara_Skill06_01</f>
+        <e type="setAttackBox">c_hit</e>
+          <f>Madara_Skill06_02</f>
+          <f>Madara_Skill06_03</f>
+        <e type="setAttackBox">c_hit</e>
+          <f>Madara_Skill06_04</f>
+          <f>Madara_Skill06_05</f>
+        <e type="setAttackBox">c_hit</e>
+          <f>Madara_Skill06_06</f>
+          <f>Madara_Skill06_07</f>
+        <e type="setAttackBox">c_hit</e>
+          <f>Madara_Skill06_08</f>
+          <f>Madara_Skill06_09</f>
+        <e type="setAttackBox">c_hit</e>
+          
+      </frame>
+    </action>
+   
+    <action name="Float">
+      <frame>
+          <f>Madara_Float_01</f>
+          <e type="setDelay">10</e>
+          <f>Madara_Float_02</f>
+          <e type="setDelay">10</e>
+          <f>Madara_Float_03</f>
+      </frame>
+    </action>
+   
+    <action name="Dead">
+      <frame>
+          <f>Madara_KnockDown_01</f>
+          <f>Madara_KnockDown_02</f>
+<e type="setSound">Audio/斑/死亡.ogg</e>
+      </frame>
+    </action>
+   
+    <action name="nAttack">
+      <data>
+	    <p type="attackType">nAttack</p>
+        <p type="attackValue">120</p>
+        <p type="attackRangeX">0</p>
+        <p type="attackRangeY">16</p>
+        <p type="cd">0</p>
+      </data>
+      <frame>
+          <f>Madara_NAttack_01</f>
+          <f>Madara_NAttack_02</f>
+          <f>Madara_NAttack_03</f>
+        <e type="setMove">8</e>
+        <e type="setAttackBox">n_hit</e>
+          <f>Madara_NAttack_04</f>
+<e type="setSound">Audio/斑/平a1.ogg</e>
+          <f>Madara_NAttack_05</f>
+          <f>Madara_NAttack_06</f>
+          <f>Madara_NAttack_07</f>
+        <e type="setMove">8</e>
+        <e type="setAttackBox">l_hit</e>
+<e type="setSound">Audio/斑/平a2.ogg</e>
+          <f>Madara_NAttack_08</f>
+          <f>Madara_NAttack_09</f>
+        <e type="setMove">-16</e>
+          <f>Madara_NAttack_10</f>
+        <e type="setMove">-16</e>
+          <f>Madara_NAttack_11</f>
+          <f>Madara_NAttack_12</f>
+<e type="setSound">Audio/斑/平a3.ogg</e>
+          <f>Madara_NAttack_13</f>
+        <e type="setAttackBox">ab_hit</e>
+          <f>Madara_NAttack_12</f>
+      </frame>
+    </action>
+
+   <action name="skill01">
+     <data>
+	   <p type="attackType">cAttack</p>
+       <p type="attackValue">215</p>
+       <p type="attackRangeX">132</p>
+       <p type="attackRangeY">32</p>
+       <p type="cd">10</p>
+     </data>
+     <frame>
+            <f>Madara_Skill01_01</f>
+          <f>Madara_Skill01_02</f>
+        <e type="setAttackBox">l_hit</e>
+          <f>Madara_Skill01_03</f>
+          <f>Madara_Skill01_04</f>
+          <f>Madara_Skill01_05</f>
+        <e type="setMove">116</e>
+        <e type="setAttackBox">c_hit</e>
+          <f>Madara_Skill01_06</f>
+          <f>Madara_Skill01_07</f>
+          <f>Madara_Skill01_08</f>
+        <e type="setAttackBox">l_hit</e>
+          <f>Madara_Skill01_09</f>
+<e type="setSound">Audio/斑/二技能一.ogg</e>
+          <f>Madara_Skill01_10</f>
+    <e type="setDelay">-4</e>
+          <f>Madara_Skill01_11</f>
+        <e type="setMove">46</e>
+        <e type="setAttackBox">c_hit</e>
+          <f>Madara_Skill01_12</f>
+    <e type="setDelay">-4</e>
+          <f>Madara_Skill01_13</f>
+    <e type="setDelay">-4</e>
+        <e type="setAttackBox">c_hit</e>
+          <f>Madara_Skill01_14</f>
+    <e type="setDelay">-4</e>
+          <f>Madara_Skill01_15</f>
+<e type="setSound">Audio/斑/二技能一.ogg</e>
+        <e type="setAttackBox">c_hit</e>
+          <f>Madara_Skill01_16</f>
+    <e type="setDelay">-4</e>
+          <f>Madara_Skill01_17</f>
+                         
+     </frame>
+   </action>
+
+    <action name="skill02">
+        <data>
+		    <p type="attackType">cAttack</p>
+            <p type="attackValue">195</p>
+            <p type="attackRangeX">500</p>
+            <p type="attackRangeY">32</p>
+            <p type="cd">14</p>
+        </data>
+        <frame>
+        <f>Madara_Skill08_09</f>
+          <f>Madara_Skill08_10</f>
+          <f>Madara_Skill08_11</f>
+          <f>Madara_Skill08_12</f>
+        <e type="setAttackBox">c_hit</e>
+          <f>Madara_Skill08_13</f>
+          <f>Madara_Skill08_14</f>
+        <e type="setAttackBox">c_hit</e>
+          <f>Madara_Skill08_15</f>
+        <e type="setAttackBox">c_hit</e>
+          <f>Madara_Skill08_16</f>
+          <f>Madara_Skill08_17</f>
+          <f>Madara_Skill08_18</f>
+        <e type="setAttackBox">c_hit</e>
+          <f>Madara_Skill08_19</f>
+          <f>Madara_Skill08_20</f>
+          <f>Madara_Skill08_21</f>
+        <e type="setAttackBox">c_hit</e>
+          <f>Madara_Skill08_22</f>
+          <f>Madara_Skill08_23</f>
+          <f>Madara_Skill08_24</f>
+        <e type="setAttackBox">c_hit</e>
+          <f>Madara_Skill08_25</f>
+          <f>Madara_Skill08_26</f>
+          <f>Madara_Skill08_27</f>
+        <e type="setAttackBox">c_hit</e>
+          <f>Madara_Skill08_28</f>
+          <f>Madara_Skill08_29</f>
+          <f>Madara_Skill08_30</f>
+          <f>Madara_Skill08_31</f>
+        <e type="setAttackBox">c_hit</e>
+          <f>Madara_Skill08_32</f>
+          <f>Madara_Skill08_33</f>            
+        </frame>
+    </action>
+
+    <action name="skill03">
+        <data>
+			<p type="attackType">cAttack</p>
+            <p type="attackValue">400</p>
+            <p type="attackRangeX">160</p>
+            <p type="attackRangeY">32</p>
+            <p type="cd">18</p>
+        </data>
+        <frame>                 
+        <e type="setSound">Audio/斑/Madara_skill3.ogg</e>
+            <f>Madara_Skill08_01</f>
+          <f>Madara_Skill08_02</f>
+        <e type="setAttackBox">o_hit</e>
+          <f>Madara_Skill08_03</f>
+          <f>Madara_Skill08_04</f>
+        <e type="setAttackBox">o2_hit</e>
+          <f>Madara_Skill08_05</f>
+        <e type="setCommand">reInvincible</e>
+          <f>Madara_Skill08_06</f>
+        <e type="setAttackBox">c_hit</e>
+          <f>Madara_Skill08_07</f>
+          <f>Madara_Skill08_08</f>
+        <e type="setAttackBox">c_hit</e>
+        </frame>
+    </action>
+
+   <action name="skill04">
+     <data>
+       <p type="attackType">cAttack</p>
+       <p type="attackValue">300</p>
+       <p type="attackRangeX">200</p>
+       <p type="attackRangeY">32</p>
+       <p type="cd">1</p>
+     </data>
+     <frame>    
+        <e type="setCommand">setInvincible</e>
+           <f>Madara_Skill07_01</f>
+          <f>Madara_Skill07_02</f>
+<e type="setSound">Audio/斑/须佐.ogg</e>
+          <f>Madara_Skill07_03</f>
+          <f>Madara_Skill07_04</f>
+          <f>Madara_Skill07_05</f>
+          <f>Madara_Skill07_06</f>
+          <f>Madara_Skill07_07</f>
+        <e type="setMon">Yasaka</e>
+          <f>Madara_Skill07_08</f>
+          <f>Madara_Skill07_09</f>
+    <e type="setDelay">50</e>
+          <f>Madara_Skill07_10</f>         
+        <e type="setCommand">reInvincible</e>
+     </frame>
+   </action>
+
+    <action name="skill05">
+        <data>
+       <p type="attackType">aAttack</p>
+       <p type="attackValue">955</p>
+       <p type="attackRangeX">264</p>
+       <p type="attackRangeY">48</p>
+       <p type="cd">1</p>
+     </data>
+     <frame>
+        <e type="setCommand">setInvincible</e>
+          <f>Madara_Skill04_01</f>
+          <f>Madara_Skill04_02</f>
+            <e type="setOugis">10</e>
+          <f>Madara_Skill04_03</f>
+          <f>Madara_Skill04_04</f>
+          <f>Madara_Skill04_05</f>
+          <f>Madara_Skill05_01</f>
+<e type="setSound">Audio/斑/五技能.ogg</e>
+          <f>Madara_Skill05_02</f>
+        <e type="setAttackBox">b_hit</e>
+          <f>Madara_Skill05_03</f>
+          <e type="setSound">Audio/斑/Madara_Susano.ogg</e>
+          <f>Madara_Skill05_04</f>
+        <e type="setAttackBox">c_hit</e>
+          <f>Madara_Skill05_05</f>
+          <f>Madara_Skill05_06</f>
+          <f>Madara_Skill05_07</f>
+        <e type="setAttackBox">c_hit</e>
+          <f>Madara_Skill05_08</f>
+          <f>Madara_Skill05_09</f>
+          <f>Madara_Skill05_10</f>
+        <e type="setAttackBox">c_hit</e>
+          <f>Madara_Skill05_11</f>
+        <e type="setCommand">reInvincible</e> 
+     </frame>
+    </action>
+    <action name="skill06">
+        <frame></frame>
+    </action>
+    <action name="skill07">
+        <frame></frame>
+    </action>
+    <action name="skill08">
+        <frame></frame>
+    </action>
+    <action name="skill09">
+        <frame></frame>
+    </action>
+    <action name="skill10">
+        <data>
+            <p type="attackType">cAttack</p>
+            <p type="attackValue">140</p>
+            <p type="attackRangeX">132</p>
+            <p type="attackRangeY">32</p>
+            <p type="cd">0</p>
+        </data>
+        <frame>
+        </frame>
+    </action>
+
+</unit>

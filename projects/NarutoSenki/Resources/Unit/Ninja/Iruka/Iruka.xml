@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="utf-8"?>
+ <unit>
+   
+    <action name="Idle">
+	 <data>
+	    <p type="attackType">Iruka</p>
+        <p type="attackValue">5500</p>
+        <p type="attackRangeX">51</p>
+        <p type="attackRangeY">71</p>
+        <p type="cd">224</p>
+      </data>
+      <frame>
+        <f>Iruka_Idle_01</f>
+        <f>Iruka_Idle_02</f>
+        <f>Iruka_Idle_03</f>
+        <f>Iruka_Idle_04</f>
+      </frame>
+    </action>
+   
+    <action name="Walk">
+      <frame>
+        <f>Iruka_Walk_01</f>
+        <f>Iruka_Walk_02</f>
+        <f>Iruka_Walk_03</f>
+        <f>Iruka_Walk_04</f>
+        <f>Iruka_Walk_05</f>
+        <f>Iruka_Walk_06</f>
+      </frame>
+    </action>
+   
+    <action name="Hurt">
+      <frame>
+        <e type="setMove">32</e>
+        <f>Iruka_Hurt_01</f>
+        <f>Iruka_Hurt_02</f>
+        <e type="setSound">Audio/Iruka/hurt.wav</e>
+      </frame>
+    </action>
+   
+   <action name="AirHurt">
+     <frame>
+         <f>Iruka_AirHurt_01</f>
+     </frame>
+   </action>
+   
+   <action name="KnockDown">
+      <frame>
+          <f>Iruka_KnockDown_01</f>
+          <e type="setDelay">10</e>
+          <f>Iruka_KnockDown_02</f>
+          <e type="setDelay">60</e>
+          <f>Iruka_KnockDown_03</f>
+          <f>Iruka_KnockDown_04</f>
+      </frame>
+    </action>
+   
+    <action name="Float">
+      <frame>
+          <f>Iruka_Float_01</f>
+          <e type="setDelay">10</e>
+      </frame>
+    </action>
+   
+    <action name="Dead">
+      <frame>
+          <f>Iruka_KnockDown_01</f>
+          <f>Iruka_KnockDown_02</f>
+          <e type="setSound">Audio/Iruka/dead.wav</e>
+      </frame>
+    </action>
+   
+    <action name="nAttack">
+      <data>
+	    <p type="attackType">nAttack</p>
+        <p type="attackValue">100</p>
+        <p type="attackRangeX">16</p>
+        <p type="attackRangeY">48</p>
+        <p type="cd">0</p>
+      </data>
+      <frame>
+        <f>Iruka_NAttack_01</f>
+        <f>Iruka_NAttack_02</f>
+        <e type="setAttackBox">n_hit</e>
+        <e type="setSound">Audio/Iruka/nAttack_1.wav</e>
+        <f>Iruka_NAttack_03</f>
+        <f>Iruka_NAttack_04</f>
+        <f>Iruka_NAttack_05</f>
+        <f>Iruka_NAttack_06</f>
+        <f>Iruka_NAttack_07</f>
+        <f>Iruka_NAttack_08</f>
+        <e type="setAttackBox">l_hit</e>
+        <e type="setSound">Audio/Iruka/nAttack_2.wav</e>
+        <f>Iruka_NAttack_09</f>
+        <f>Iruka_NAttack_10</f>
+        <f>Iruka_NAttack_11</f>
+        <f>Iruka_NAttack_12</f>
+      </frame>
+    </action>
+
+   <action name="skill01">
+     <data>
+	   <p type="attackType">Summon</p>
+       <p type="attackValue">0</p>
+       <p type="attackRangeX">0</p>
+       <p type="attackRangeY">10</p>
+       <p type="cd">10</p>
+          <p type="combatPoint">1260</p>
+     </data>
+     <frame>
+      <e type="setSound">Audio/Iruka/skill1.wav</e>
+      <f>Iruka_Skill01_01</f>
+      <f>Iruka_Skill01_02</f>
+      <e type="setMon">Mine1</e>
+     </frame>
+   </action>
+
+    <action name="skill02">
+        <data>
+		    <p type="attackType">cAttack</p>
+            <p type="attackValue">192</p>
+            <p type="attackRangeX">30</p>
+            <p type="attackRangeY">30</p>
+            <p type="cd">15</p>
+             <p type="combatPoint">2080</p>
+        </data>
+        <frame>
+          <f>Iruka_Skill02_01</f>
+          <e type="setSound">Audio/Iruka/skill2.wav</e>
+          <e type="setAttackBox">ac_hit</e>
+          <f>Iruka_Skill02_02</f>
+          <e type="setAttackBox">ac_hit</e>
+          <f>Iruka_Skill02_03</f>
+          <e type="setAttackBox">ac_hit</e>
+          <f>Iruka_Skill02_04</f>
+          <e type="setAttackBox">ac_hit</e>
+          <f>Iruka_Skill02_05</f>
+          <e type="setAttackBox">ac_hit</e>
+          <f>Iruka_Skill02_06</f>
+          <e type="setAttackBox">ac_hit</e>
+        </frame>
+    </action>
+
+    <action name="skill03">
+        <data>
+			<p type="attackType">aAttack</p>
+            <p type="attackValue">299</p>
+            <p type="attackRangeX">30</p>
+            <p type="attackRangeY">30</p>
+            <p type="cd">25</p>
+             <p type="combatPoint">5600</p>
+        </data>
+        <frame>
+            <f>Iruka_Skill03_01</f>
+            <f>Iruka_Skill03_02</f>
+            <e type="setSound">Audio/Iruka/poof.wav</e>
+            <f>Iruka_Skill03_03</f>
+            <f>Iruka_Skill03_04</f>
+            <f>Iruka_Skill03_05</f>
+            <f>Iruka_Skill03_06</f>
+            <f>Iruka_Skill03_07</f>
+            <e type="setDelay">10</e>
+            <f>Iruka_Skill03_08</f>
+            <e type="setSound">Audio/Iruka/skill3.wav</e>
+            <e type="setAttackBox">c_hit</e>
+            <f>Iruka_Skill03_09</f>
+            <e type="setAttackBox">c_hit</e>
+            <f>Iruka_Skill03_10</f>
+            <e type="setAttackBox">c_hit</e>
+            <f>Iruka_Skill03_11</f>
+            <e type="setAttackBox">c_hit</e>
+        </frame>
+    </action>
+
+   <action name="skill04">
+     <data>
+       <p type="attackType">aAttack</p>
+       <p type="attackValue">700</p>
+       <p type="attackRangeX">48</p>
+       <p type="attackRangeY">48</p>
+       <p type="cd">1</p>
+      <p type="combatPoint">3200</p>
+     </data>
+     <frame>
+        <e type="setSound">Audio/Effect/ougis.ogg</e>
+        <f>Iruka_Skill04_01</f>
+        <e type="setSound">Audio/Iruka/come.wav</e>
+        <f>Iruka_Skill04_02</f>
+        <f>Iruka_Skill04_03</f>
+        <e type="setSound">Audio/Iruka/naruto_attack.wav</e>
+        <e type="setAttackBox">f_hit</e>
+        <f>Iruka_Skill04_04</f>
+        <e type="setSound">Audio/Iruka/poof.wav</e>
+        <f>Iruka_Skill04_05</f>
+        <f>Iruka_Skill04_06</f>
+        <f>Iruka_Skill04_07</f>
+        <f>Iruka_Skill04_08</f>
+        <f>Iruka_Skill04_09</f>
+        <e type="setSound">Audio/Iruka/skill4.wav</e>
+        <e type="setBullet">FlameShot</e>
+     </frame>
+   </action>
+
+    <action name="skill05">
+      <data>
+       <p type="attackType">cAttack</p>
+       <p type="attackValue">237</p>
+       <p type="attackRangeX">48</p>
+       <p type="attackRangeY">48</p>
+       <p type="cd">1</p>
+        <p type="combatPoint">8360</p>
+     </data>
+     <frame>
+        <e type="setSound">Audio/Effect/ougis.ogg</e>
+        <e type="setOugis">10</e>
+        <f>Iruka_Skill05_01</f>
+        <e type="setSound">Audio/Iruka/come.wav</e>
+        <f>Iruka_Skill05_02</f>
+        <e type="setCommand">setInvincible</e>
+        <f>Iruka_Skill05_03</f>
+        <e type="setSound">Audio/Iruka/poof.wav</e>
+        <f>Iruka_Skill05_04</f>
+        <f>Iruka_Skill05_05</f>
+        <f>Iruka_Skill05_06</f>
+        <f>Iruka_Skill05_07</f>
+        <e type="setSound">Audio/Iruka/skill5_1.wav</e>
+        <f>Iruka_Skill05_08</f>
+        <f>Iruka_Skill05_09</f>
+        <f>Iruka_Skill05_10</f>
+        <f>Iruka_Skill05_11</f>
+        <f>Iruka_Skill05_12</f>
+        <e type="setSound">Audio/Iruka/skill5_2.wav</e>
+        <e type="setAttackBox">c_hit</e>
+        <f>Iruka_Skill05_13</f>
+        <e type="setAttackBox">c_hit</e>
+        <f>Iruka_Skill05_14</f>
+        <e type="setAttackBox">c_hit</e>
+        <f>Iruka_Skill05_12</f>
+        <e type="setAttackBox">c_hit</e>
+        <f>Iruka_Skill05_13</f>
+        <e type="setAttackBox">c_hit</e>
+        <f>Iruka_Skill05_14</f>
+        <e type="setAttackBox">c_hit</e>
+        <f>Iruka_Skill05_12</f>
+        <e type="setAttackBox">c_hit</e>
+        <f>Iruka_Skill05_13</f>
+        <e type="setAttackBox">c_hit</e>
+        <f>Iruka_Skill05_14</f>
+        <e type="setAttackBox">c_hit</e>
+        <f>Iruka_Skill05_15</f>
+        <e type="setAttackBox">c_hit</e>
+        <f>Iruka_Skill05_16</f>
+        <e type="setAttackBox">c_hit</e>
+        <f>Iruka_Skill05_17</f>
+        <e type="setAttackBox">f2_hit</e>
+        <f>Iruka_Skill05_18</f>
+        <e type="setSound">Audio/Iruka/poof.wav</e>
+        <e type="setSound">Audio/Iruka/explosion.wav</e>
+        <f>Iruka_Skill05_19</f>
+        <f>Iruka_Skill05_20</f>
+        <f>Iruka_Skill05_21</f>
+        <f>Iruka_Skill05_22</f>
+        <e type="setCommand">reInvincible</e>
+     </frame>
+    </action>
+    <action name="skill06">
+        <frame></frame>
+    </action>
+    <action name="skill07">
+        <frame></frame>
+    </action>
+    <action name="skill08">
+        <frame></frame>
+    </action>
+    <action name="skill09">
+        <frame></frame>
+    </action>
+    <action name="skill10">
+        <data>
+            <p type="attackType">Bullet</p>
+            <p type="attackValue">0</p>
+            <p type="attackRangeX">0</p>
+            <p type="attackRangeY">0</p>
+            <p type="cd">0</p>
+        </data>
+        <frame>
+
+        </frame>
+    </action>
+   
+   
+</unit>

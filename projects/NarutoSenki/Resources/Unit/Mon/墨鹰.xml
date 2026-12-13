@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+ <unit>
+   
+    <action name="Idle">
+	 <data>
+	    <p type="attackType">Dogs</p>
+        <p type="attackValue">0</p>
+        <p type="attackRangeX">51</p>
+        <p type="attackRangeY">11</p>
+        <p type="cd">224</p>
+      </data>
+      <frame>
+          <f>Sai_Skill03_01</f>
+          <f>Sai_Skill03_02</f>
+          <f>Sai_Skill03_03</f>
+          <f>Sai_Skill03_04</f>
+          <f>Sai_Skill03_05</f>
+          <f>Sai_Skill03_06</f>
+      </frame>
+    </action>
+   
+    <action name="Walk">
+      <frame>
+          <f>Sai_Skill03_01</f>
+          <f>Sai_Skill03_02</f>
+          <f>Sai_Skill03_03</f>
+          <f>Sai_Skill03_04</f>
+          <f>Sai_Skill03_05</f>
+          <f>Sai_Skill03_06</f>
+      </frame>
+    </action>
+   
+    <action name="Hurt">
+      <frame>
+      </frame>
+    </action>
+   
+   <action name="AirHurt">
+     <frame>
+
+     </frame>
+   </action>
+   
+   <action name="KnockDown">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="Float">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="Dead">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="nAttack">
+      <data>
+	    <p type="attackType">aAttack</p>
+        <p type="attackValue">400</p>
+        <p type="attackRangeX">48</p>
+        <p type="attackRangeY">32</p>
+        <p type="cd">0</p>
+      </data>
+      <frame>
+          <f>Sai_Skill03_07</f>
+          <f>Sai_Skill03_08</f>
+          <f>Sai_Skill03_09</f>
+          <f>Sai_Skill03_10</f>
+          <e type="setAttackBox">a_hit</e>
+          <f>Sai_Skill03_11</f>
+          <f>Sai_Skill03_12</f>
+          <f>Sai_Skill03_13</f>
+          <e type="setAttackBox">c_hit</e>
+          <f>Sai_Skill03_14</f>
+          <f>Sai_Skill03_15</f>
+          <f>Sai_Skill03_16</f>
+          <e type="setAttackBox">b_hit</e>
+          <f>Sai_Skill03_17</f>
+          <f>Sai_Skill03_18</f>
+          <f>Sai_Skill03_19</f>
+          <e type="setAttackBox">c_hit</e>
+          <f>Sai_Skill03_20</f>
+          <f>Sai_Skill03_21</f>
+          <e type="setAttackBox">c_hit</e>
+        <e type="setDetonation">0</e>
+      </frame>
+    </action>
+
+</unit>

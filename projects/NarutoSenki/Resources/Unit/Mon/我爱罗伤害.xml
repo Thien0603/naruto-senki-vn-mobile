@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+ <unit>
+   
+    <action name="Idle">
+	 <data>
+	    <p type="attackType">Snake</p>
+        <p type="attackValue">0</p>
+        <p type="attackRangeX">51</p>
+        <p type="attackRangeY">11</p>
+        <p type="cd">224</p>
+      </data>
+      <frame>
+        <f>空白</f>
+        <e type="setDetonation">0</e>
+      </frame>
+    </action>
+   
+    <action name="Walk">
+      <frame>
+        <f>空白</f>
+        <f>空白</f>
+        <f>空白</f>
+        <e type="setDetonation">0</e>
+      </frame>
+    </action>
+   
+    <action name="Hurt">
+      <frame>
+      </frame>
+    </action>
+   
+   <action name="AirHurt">
+     <frame>
+
+     </frame>
+   </action>
+   
+   <action name="KnockDown">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="Float">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="Dead">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="nAttack">
+      <data>
+	    <p type="attackType">aAttack</p>
+        <p type="attackValue">130</p>
+        <p type="attackRangeX">132</p>
+        <p type="attackRangeY">32</p>
+        <p type="cd">0</p>
+      </data>
+      <frame>
+        <f>空白</f>
+        <f>空白</f>
+        <f>空白</f>
+        <e type="setAttackBox">c_hit</e>
+        <f>空白</f>
+        <f>空白</f>
+        <f>空白</f>
+        <e type="setAttackBox">c_hit</e>
+         <e type="setSound">Audio/Effect/stick_damage.ogg</e>
+        <e type="setDetonation">0</e>
+      </frame>
+    </action>
+
+</unit>

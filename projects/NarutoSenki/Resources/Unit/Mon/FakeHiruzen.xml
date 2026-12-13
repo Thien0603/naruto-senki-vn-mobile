@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+ <unit>
+   
+    <action name="Idle">
+	 <data>
+	    <p type="attackType">Tiger</p>
+        <p type="attackValue">0</p>
+        <p type="attackRangeX">29</p>
+        <p type="attackRangeY">15</p>
+        <p type="cd">224</p>
+      </data>
+      <frame>
+        <f>Hiruzen_Idle_001</f>
+        <f>Hiruzen_Idle_002</f>
+        <f>Hiruzen_Idle_003</f>
+        <f>Hiruzen_Idle_004</f>
+        <f>Hiruzen_Idle_001</f>
+        <f>Hiruzen_Idle_002</f>
+        <f>Hiruzen_Idle_003</f>
+        <f>Hiruzen_Idle_004</f>
+        <f>Hiruzen_Idle_001</f>
+        <f>Hiruzen_Idle_002</f>
+        <f>Hiruzen_Idle_003</f>
+        <f>Hiruzen_Idle_004</f>
+        <f>Hiruzen_Idle_001</f>
+        <f>Hiruzen_Idle_002</f>
+        <f>Hiruzen_Idle_003</f>
+        <f>Hiruzen_Idle_004</f>
+        <f>Hiruzen_Idle_001</f>
+        <f>Hiruzen_Idle_002</f>
+        <f>Hiruzen_Idle_003</f>
+        <f>Hiruzen_Idle_004</f>
+        <f>Hiruzen_Idle_001</f>
+        <f>Hiruzen_Idle_002</f>
+        <f>Hiruzen_Idle_003</f>
+        <f>Hiruzen_Idle_004</f>
+        <e type="setSkillEffect">smk</e>
+        <e type="setDetonation">0</e>
+      </frame>
+    </action>
+   
+    <action name="Walk">
+      <frame>
+        <f>Hiruzen_Walk_01</f>
+        <f>Hiruzen_Walk_02</f>
+        <f>Hiruzen_Walk_03</f>
+        <f>Hiruzen_Walk_04</f>
+        <f>Hiruzen_Walk_05</f>
+        <f>Hiruzen_Walk_06</f>
+      </frame>
+    </action>
+   
+    <action name="Hurt">
+      <frame>
+      </frame>
+    </action>
+   
+   <action name="AirHurt">
+     <frame>
+     </frame>
+   </action>
+   
+   <action name="KnockDown">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="Float">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="Dead">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="nAttack">
+      <data>
+	    <p type="attackType">aAttack</p>
+        <p type="attackValue">91</p>
+        <p type="attackRangeX">48</p>
+        <p type="attackRangeY">32</p>
+        <p type="cd">0</p>
+      </data>
+      <frame>
+        <f>Hiruzen_Stance_007</f>
+        <e type="setSound">Audio/Effect/stick_damage.ogg</e>
+        <e type="setDelay">-3</e>
+        <f>Hiruzen_Stance_006</f>
+        <e type="setDelay">-3</e>
+        <f>Hiruzen_Stance_005</f>
+        <e type="setDelay">-3</e>
+        <f>Hiruzen_Stance_004</f>
+        <e type="setDelay">-3</e>
+        <f>Hiruzen_Stance_003</f>
+        <e type="setDelay">-3</e>
+        <f>Hiruzen_Stance_002</f>
+        <e type="setDelay">-3</e>
+        <f>Hiruzen_Stance_001</f>
+        <e type="setDelay">-3</e>
+        <f>Doryudan_Move_001</f>
+        <e type="setDelay">-3</e>
+        <f>Doryudan_Move_002</f>
+        <e type="setDelay">-3</e>
+        <f>Doryudan_Move_003</f>
+        <e type="setDelay">-3</e>
+        <f>Doryudan_Move_010</f>
+        <e type="setDelay">-3</e>
+        <f>Doryudan_Move_004</f>
+        <e type="setSound">Audio/Effect/stick_damage.ogg</e>
+        <e type="setAttackBox">s_hit</e>
+        <f>Doryudan_Move_005</f>
+        <e type="setAttackBox">a_hit</e>
+        <f>Doryudan_Move_006</f>
+        <e type="setAttackBox">s_hit</e>
+        <f>Doryudan_Move_007</f>
+        <e type="setSound">Audio/Effect/stick_damage.ogg</e>
+        <e type="setAttackBox">a_hit</e>
+        <f>Doryudan_Move_008</f>
+        <e type="setAttackBox">s_hit</e>
+        <f>Doryudan_Move_009</f>
+        <e type="setAttackBox">a_hit</e>
+        <f>Doryudan_Move_004</f>
+        <e type="setSound">Audio/Effect/stick_damage.ogg</e>
+        <e type="setAttackBox">s_hit</e>
+        <f>Doryudan_Move_005</f>
+        <e type="setAttackBox">a_hit</e>
+        <f>Doryudan_Move_006</f>
+        <e type="setAttackBox">s_hit</e>
+        <f>Doryudan_Move_007</f>
+        <e type="setSound">Audio/Effect/stick_damage.ogg</e>
+        <e type="setAttackBox">a_hit</e>
+        <f>Doryudan_Move_008</f>
+        <e type="setAttackBox">s_hit</e>
+        <f>Doryudan_Move_009</f>
+        <e type="setAttackBox">a_hit</e>
+        <f>Doryudan_Move_004</f>
+        <e type="setSound">Audio/Effect/stick_damage.ogg</e>
+        <e type="setAttackBox">s_hit</e>
+        <f>Doryudan_Move_005</f>
+        <e type="setAttackBox">a_hit</e>
+        <f>Doryudan_Move_006</f>
+        <e type="setAttackBox">s_hit</e>
+        <f>Doryudan_Move_007</f>
+        <e type="setSound">Audio/Effect/stick_damage.ogg</e>
+        <e type="setAttackBox">a_hit</e>
+        <f>Doryudan_Move_008</f>
+        <e type="setAttackBox">s_hit</e>
+        <f>Doryudan_Move_009</f>
+        <e type="setAttackBox">a_hit</e>
+        <f>Doryudan_Move_004</f>
+        <e type="setSound">Audio/Effect/stick_damage.ogg</e>
+        <e type="setAttackBox">s_hit</e>
+        <f>Doryudan_Move_005</f>
+        <e type="setAttackBox">a_hit</e>
+        <f>Doryudan_Move_006</f>
+        <e type="setAttackBox">s_hit</e>
+        <f>Doryudan_Move_007</f>
+        <e type="setSound">Audio/Effect/stick_damage.ogg</e>
+        <e type="setAttackBox">a_hit</e>
+        <f>Doryudan_Move_008</f>
+        <e type="setAttackBox">s_hit</e>
+        <f>Doryudan_Move_009</f>
+        <e type="setAttackBox">a_hit</e>
+        <f>Doryudan_Move_010</f>
+        <e type="setDelay">20</e>
+        <f>Doryudan_Move_003</f>
+        <e type="setDelay">-3</e>
+        <f>Doryudan_Move_002</f>
+        <e type="setDelay">-3</e>
+        <f>Doryudan_Move_001</f>
+        <e type="setDelay">-3</e>
+        <e type="setDetonation">0</e>
+      </frame>
+    </action>
+
+</unit>

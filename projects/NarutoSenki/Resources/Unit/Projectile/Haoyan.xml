@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+ <unit>
+   
+    <action name="Idle">
+	 <data>
+	    <p type="attackType">Haoyan</p>
+        <p type="attackValue">0</p>
+        <p type="attackRangeX">0</p>
+        <p type="attackRangeY">0</p>
+        <p type="cd">0</p>
+      </data>
+      <frame>
+        <f>?_Move_01</f>
+      </frame>
+    </action>
+   
+    <action name="Walk">
+      <frame>
+
+      </frame>
+    </action>
+   
+    <action name="Hurt">
+      <frame>
+      </frame>
+    </action>
+   
+   <action name="AirHurt">
+     <frame>
+
+     </frame>
+   </action>
+   
+   <action name="KnockDown">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="Float">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="Dead">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="nAttack">
+      <data>
+	    <p type="attackType">aAttack</p>
+        <p type="attackValue">200</p>
+        <p type="attackRangeX">24</p>
+        <p type="attackRangeY">10</p>
+        <p type="cd">0</p>
+      </data>
+      <frame>
+        <e type="setMove">38</e>
+        <f>?_Move_01</f>
+        <f>?_Move_01</f>
+        <f>Obito_Mon01_01</f>
+        <e type="setAttackBox">a_hit</e>
+        <f>Obito_Mon01_02</f>
+        <f>Obito_Mon01_03</f>
+        <e type="setAttackBox">a_hit</e>
+        <f>Obito_Mon01_04</f>
+        <f>Obito_Mon01_05</f>
+        <e type="setAttackBox">a_hit</e>
+        <f>Obito_Mon01_06</f>
+        <f>Obito_Mon01_07</f>
+        <e type="setAttackBox">a_hit</e>
+        <f>Obito_Mon01_08</f>
+        <f>Obito_Mon01_09</f>
+        <e type="setAttackBox">a_hit</e>
+        <f>Obito_Mon01_10</f>
+        <f>Obito_Mon01_11</f>
+        <e type="setAttackBox">a_hit</e>
+        <f>Obito_Mon01_12</f>
+      <e type="setDetonation">0</e>
+      </frame>
+    </action>
+
+</unit>

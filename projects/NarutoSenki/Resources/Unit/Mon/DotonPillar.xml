@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+ <unit>
+   
+    <action name="Idle">
+	 <data>
+	    <p type="attackType">Snake</p>
+        <p type="attackValue">0</p>
+        <p type="attackRangeX">51</p>
+        <p type="attackRangeY">11</p>
+        <p type="cd">400</p>
+      </data>
+      <frame>
+        <f>TodonPillar_Move_001</f>
+      </frame>
+    </action>
+   
+    <action name="Walk">
+      <frame>
+     <f>TodonPillar_Move_001</f>
+        <f>TodonPillar_Move_002</f>
+        <f>TodonPillar_Move_003</f>
+        <f>TodonPillar_Move_004</f>
+      </frame>
+    </action>
+   
+    <action name="Hurt">
+      <frame>
+      </frame>
+    </action>
+   
+   <action name="AirHurt">
+     <frame>
+
+     </frame>
+   </action>
+   
+   <action name="KnockDown">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="Float">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="Dead">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="nAttack">
+      <data>
+	    <p type="attackType">aAttack</p>
+        <p type="attackValue">100</p>
+        <p type="attackRangeX">10</p>
+        <p type="attackRangeY">10</p>
+        <p type="cd">0</p>
+      </data>
+      <frame>
+          <e type="setSound">Audio/Shikamaru/猿魔02.mp3</e> 
+         <f>TodonPillar_Move_001</f>
+          <e type="setChargeB">60</e>
+          <e type="setSound">Audio/Shikamaru/猿魔02.mp3</e> 
+        <f>TodonPillar_Move_002</f>
+          <e type="setChargeB">60</e>
+         <e type="setAttackBox">o_hit</e>
+          <e type="setSound">Audio/Shikamaru/猿魔02.mp3</e> 
+        <f>TodonPillar_Move_003</f>
+          <e type="setChargeB">60</e>
+          <e type="setSound">Audio/Shikamaru/猿魔02.mp3</e> 
+        <f>TodonPillar_Move_004</f>
+          <e type="setChargeB">60</e>
+         <e type="setAttackBox">o_hit</e>
+         <f>TodonPillar_Move_005</f>
+         <f>TodonPillar_Move_006</f>
+        <e type="setDelay">10</e>
+          <e type="setSound">Audio/Shikamaru/猿魔03.mp3</e> 
+         <e type="setAttackBox">ct_hit</e>
+         <f>TodonPillar_Move_008</f>
+         <f>TodonPillar_Move_009</f>
+         <e type="setAttackBox">c_hit</e>
+         <f>TodonPillar_Move_0010</f>
+         <f>TodonPillar_Move_0011</f>
+         <f>TodonPillar_Move_0012</f>
+         <f>TodonPillar_Move_0013</f>
+         <e type="setAttackBox">c_hit</e>
+         <f>TodonPillar_Move_0014</f>
+         <f>TodonPillar_Move_0015</f>
+         <f>TodonPillar_Move_0016</f>
+         <e type="setAttackBox">c_hit</e>
+         <f>TodonPillar_Move_0017</f>
+         <f>TodonPillar_Move_0018</f>
+         <e type="setAttackBox">c_hit</e>
+         <f>TodonPillar_Move_0019</f>
+          <f>TodonPillar_Move_007</f>
+        <e type="setDelay">480</e>
+        <e type="setSkillEffect">smk</e>
+        <e type="setDetonation">0</e>
+      </frame>
+    </action>
+
+</unit>

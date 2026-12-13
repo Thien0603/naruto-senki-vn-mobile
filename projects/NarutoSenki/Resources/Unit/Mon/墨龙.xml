@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+ <unit>
+   
+    <action name="Idle">
+	 <data>
+	    <p type="attackType">Dogs</p>
+        <p type="attackValue">0</p>
+        <p type="attackRangeX">51</p>
+        <p type="attackRangeY">11</p>
+        <p type="cd">224</p>
+      </data>
+      <frame>
+          <f>Sai_NAttack_01</f>
+      </frame>
+    </action>
+   
+    <action name="Walk">
+      <frame>
+          <f>Sai_NAttack_01</f>
+      </frame>
+    </action>
+   
+    <action name="Hurt">
+      <frame>
+      </frame>
+    </action>
+   
+   <action name="AirHurt">
+     <frame>
+
+     </frame>
+   </action>
+   
+   <action name="KnockDown">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="Float">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="Dead">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="nAttack">
+      <data>
+	    <p type="attackType">aAttack</p>
+        <p type="attackValue">300</p>
+        <p type="attackRangeX">48</p>
+        <p type="attackRangeY">32</p>
+        <p type="cd">0</p>
+      </data>
+      <frame>
+          <f>Sai_Skill04_20</f>
+          <f>Sai_Skill04_21</f>
+          <f>Sai_Skill04_22</f>
+          <e type="setAttackBox">c_hit</e>
+          <f>Sai_Skill04_23</f>
+          <f>Sai_Skill04_24</f>
+          <f>Sai_Skill04_25</f>
+          <e type="setAttackBox">c_hit</e>
+          <f>Sai_Skill04_26</f>
+          <f>Sai_Skill04_27</f>
+          <f>Sai_Skill04_28</f>
+          <e type="setAttackBox">b_hit</e>
+          <e type="setSound">Audio/SaiNew/Scream.wav</e>
+          <f>Sai_Skill04_29</f>
+          <f>Sai_Skill04_30</f>
+          <f>Sai_Skill04_31</f>
+          <e type="setAttackBox">c_hit</e>
+        <e type="setDetonation">0</e>
+      </frame>
+    </action>
+
+</unit>

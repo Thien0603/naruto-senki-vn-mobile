@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+ <unit>
+   
+    <action name="Idle">
+	 <data>
+	    <p type="attackType">Jibaku</p>
+        <p type="attackValue">0</p>
+        <p type="attackRangeX">51</p>
+        <p type="attackRangeY">11</p>
+        <p type="cd">224</p>
+      </data>
+      <frame>
+           <f>Madara_Skill07_11</f>
+        <e type="setMove">29</e>
+          <f>Madara_Skill07_12</f>
+        <e type="setMove">29</e>
+        <e type="setAttackBox">l_hit</e>
+          <f>Madara_Skill07_13</f>
+        <e type="setMove">20</e>
+        <e type="setAttackBox">a_hit</e>
+          <f>Madara_Skill07_14</f>
+        <e type="setMove">29</e>
+          <f>Madara_Skill07_15</f>
+        <e type="setMove">29</e>
+        <e type="setAttackBox">l_hit</e>
+          <f>Madara_Skill07_16</f>
+        <e type="setAttackBox">s_hit</e>
+          <f>Madara_Skill07_17</f>
+          <f>Madara_Skill07_18</f>
+        <e type="setAttackBox">a_hit</e>
+          <f>Madara_Skill07_19</f>
+          <f>Madara_Skill07_20</f>
+        <e type="setAttackBox">c_hit</e>
+          <f>Madara_Skill07_21</f>
+          <f>Madara_Skill07_22</f>
+          <f>Madara_Skill07_23</f>
+          <f>Madara_Skill07_24</f>
+        <e type="setAttackBox">c_hit</e>
+          <f>Madara_Skill07_25</f>
+          <f>Madara_Skill07_26</f>
+          <f>Madara_Skill07_27</f>
+          <f>Madara_Skill07_28</f>
+        <e type="setAttackBox">c_hit</e>
+          <f>Madara_Skill07_29</f>
+          <f>Madara_Skill07_30</f>
+          <f>Madara_Skill07_31</f>
+          <f>Madara_Skill07_32</f>
+        <e type="setAttackBox">c_hit</e>
+          <f>Madara_Skill07_33</f>
+          <f>Madara_Skill07_34</f>
+          <f>Madara_Skill07_35</f>
+        <e type="setAttackBox">c_hit</e>
+          <e type="setDetonation">0</e>
+      </frame>
+    </action>
+   
+    <action name="Walk">
+      <frame>
+           <f>Madara_Skill07_11</f>
+        <e type="setMove">29</e>
+          <f>Madara_Skill07_12</f>
+        <e type="setMove">29</e>
+        <e type="setAttackBox">l_hit</e>
+          <f>Madara_Skill07_13</f>
+        <e type="setMove">20</e>
+        <e type="setAttackBox">a_hit</e>
+          <f>Madara_Skill07_14</f>
+        <e type="setMove">29</e>
+          <f>Madara_Skill07_15</f>
+        <e type="setMove">29</e>
+        <e type="setAttackBox">l_hit</e>
+          <f>Madara_Skill07_16</f>
+        <e type="setAttackBox">s_hit</e>
+          <f>Madara_Skill07_17</f>
+          <f>Madara_Skill07_18</f>
+        <e type="setAttackBox">a_hit</e>
+          <f>Madara_Skill07_19</f>
+          <f>Madara_Skill07_20</f>
+        <e type="setAttackBox">c_hit</e>
+          <f>Madara_Skill07_21</f>
+          <f>Madara_Skill07_22</f>
+          <f>Madara_Skill07_23</f>
+          <f>Madara_Skill07_24</f>
+        <e type="setAttackBox">c_hit</e>
+          <f>Madara_Skill07_25</f>
+          <f>Madara_Skill07_26</f>
+          <f>Madara_Skill07_27</f>
+          <f>Madara_Skill07_28</f>
+        <e type="setAttackBox">c_hit</e>
+          <f>Madara_Skill07_29</f>
+          <f>Madara_Skill07_30</f>
+          <f>Madara_Skill07_31</f>
+          <f>Madara_Skill07_32</f>
+        <e type="setAttackBox">c_hit</e>
+          <f>Madara_Skill07_33</f>
+          <f>Madara_Skill07_34</f>
+          <f>Madara_Skill07_35</f>
+        <e type="setAttackBox">c_hit</e>
+          <e type="setDetonation">0</e>
+      </frame>
+    </action>
+   
+    <action name="Hurt">
+      <frame>
+      </frame>
+    </action>
+   
+   <action name="AirHurt">
+     <frame>
+
+     </frame>
+   </action>
+   
+   <action name="KnockDown">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="Float">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="Dead">
+      <frame>
+          <f>Madara_Skill07_35</f>
+      </frame>
+    </action>
+   
+    <action name="nAttack">
+      <data>
+	    <p type="attackType">aAttack</p>
+        <p type="attackValue">150</p>
+        <p type="attackRangeX">192</p>
+        <p type="attackRangeY">64</p>
+        <p type="cd">0</p>
+      </data>
+      <frame>
+          <f>Madara_Skill07_11</f>
+        <e type="setMove">29</e>
+          <f>Madara_Skill07_12</f>
+        <e type="setMove">29</e>
+        <e type="setAttackBox">l_hit</e>
+          <f>Madara_Skill07_13</f>
+        <e type="setMove">20</e>
+        <e type="setAttackBox">a_hit</e>
+          <f>Madara_Skill07_14</f>
+        <e type="setMove">29</e>
+          <f>Madara_Skill07_15</f>
+        <e type="setMove">29</e>
+        <e type="setAttackBox">l_hit</e>
+          <f>Madara_Skill07_16</f>
+        <e type="setAttackBox">s_hit</e>
+          <f>Madara_Skill07_17</f>
+          <f>Madara_Skill07_18</f>
+        <e type="setAttackBox">a_hit</e>
+          <f>Madara_Skill07_19</f>
+          <f>Madara_Skill07_20</f>
+        <e type="setAttackBox">c_hit</e>
+          <f>Madara_Skill07_21</f>
+          <f>Madara_Skill07_22</f>
+          <f>Madara_Skill07_23</f>
+          <f>Madara_Skill07_24</f>
+        <e type="setAttackBox">c_hit</e>
+          <f>Madara_Skill07_25</f>
+          <f>Madara_Skill07_26</f>
+          <f>Madara_Skill07_27</f>
+          <f>Madara_Skill07_28</f>
+        <e type="setAttackBox">c_hit</e>
+          <f>Madara_Skill07_29</f>
+          <f>Madara_Skill07_30</f>
+          <f>Madara_Skill07_31</f>
+          <f>Madara_Skill07_32</f>
+        <e type="setAttackBox">c_hit</e>
+          <f>Madara_Skill07_33</f>
+          <f>Madara_Skill07_34</f>
+          <f>Madara_Skill07_35</f>
+        <e type="setAttackBox">c_hit</e>
+          <e type="setDetonation">0</e>
+      </frame>
+    </action>
+
+</unit>

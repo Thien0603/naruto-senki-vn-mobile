@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+ <unit>
+   
+    <action name="Idle">
+	 <data>
+	    <p type="attackType">Senbons</p>
+        <p type="attackValue">0</p>
+        <p type="attackRangeX">49</p>
+        <p type="attackRangeY">47</p>
+        <p type="cd">0</p>
+      </data>
+      <frame>
+        <f>TsukumoSenbons</f>
+      </frame>
+    </action>
+   
+    <action name="Walk">
+      <frame>
+
+      </frame>
+    </action>
+   
+    <action name="Hurt">
+      <frame>
+      </frame>
+    </action>
+   
+   <action name="AirHurt">
+     <frame>
+
+     </frame>
+   </action>
+   
+   <action name="KnockDown">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="Float">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="Dead">
+      <frame>
+      </frame>
+    </action>
+   
+    <action name="nAttack">
+      <data>
+	    <p type="attackType">nAttack</p>
+        <p type="attackValue">1000</p>
+        <p type="attackRangeX">72</p>
+        <p type="attackRangeY">72</p>
+        <p type="cd">0</p>
+      </data>
+      <frame>       
+        <f>TsukumoSenbons</f>
+        <e type="setSound">Audio/Effect/Shisui-001.ogg</e>
+        <f>TsukumoSenbons</f>
+        <f>TsukumoSenbons</f>
+        <e type="setChargeB">100</e>
+         <e type="setAttackBox">bl_hit</e>
+        <f>TsukumoSenbons</f>   
+        <e type="setChargeB">200</e>
+        <f>TsukumoSenbons</f>   
+        <e type="setChargeB">300</e>
+         <e type="setAttackBox">bl_hit</e>
+<e type="setDetonation">10</e>
+      </frame>
+    </action>
+
+</unit>
