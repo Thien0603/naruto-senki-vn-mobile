@@ -423,6 +423,7 @@ def main():
         "-miphoneos-version-min=12.0",
         "-O3",
         "-DNDEBUG",
+        "-DCC_TARGET_OS_IPHONE",
         "-DCOCOS2D_DEBUG=0",
         "-DLUA_OK=0",
         "-DUSE_FILE32API",
