@@ -546,7 +546,7 @@ public:
 	bool hasMonsterArrayAny() { return !_monsterArray.empty(); }
 	void removeMon(CharacterBase *mo) {
 		if (hasMonsterArrayAny())
-			std::erase(_monsterArray, mo);
+			vecErase(_monsterArray, mo);
 	}
 	void removeAllMonAndCleanup(const string &name) {
 		if (hasMonsterArrayAny()) {
@@ -554,7 +554,7 @@ public:
 			{
 				if (mo->getName() == name)
 				{
-					std::erase(_monsterArray, mo);
+					vecErase(_monsterArray, mo);
 					mo->removeFromParent();
 				}
 			}

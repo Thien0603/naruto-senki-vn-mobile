@@ -128,9 +128,9 @@ protected:
 		stopAllActions();
 
 		if (isKonohaGroup())
-			std::erase(getGameLayer()->_KonohaFlogArray, this);
+			vecErase(getGameLayer()->_KonohaFlogArray, this);
 		else
-			std::erase(getGameLayer()->_AkatsukiFlogArray, this);
+			vecErase(getGameLayer()->_AkatsukiFlogArray, this);
 
 		removeFromParent();
 	}

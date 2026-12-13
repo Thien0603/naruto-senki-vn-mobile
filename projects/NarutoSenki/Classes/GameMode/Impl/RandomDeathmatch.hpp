@@ -113,7 +113,7 @@ public:
 				// TODO: Remove all Clone
 
 				c->removeAllClones();
-				std::erase(getGameLayer()->_CharacterArray, c);
+				vecErase(getGameLayer()->_CharacterArray, c);
 				getGameLayer()->clearAllFlogsMainTarget(c);
 
 				if (c->_shadow)

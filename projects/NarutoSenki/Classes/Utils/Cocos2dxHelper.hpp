@@ -1,4 +1,5 @@
 #pragma once
+#include <algorithm>
 #include "cocos2d.h"
 #include "../../../scripting/lua/cocos2dx_support/CCLuaEngine.h"
 #include "Utils/CCDeprecated.h"
@@ -15,6 +16,12 @@ using namespace fmt;
 
 using namespace cocos2d;
 using namespace std;
+
+template <typename Vec, typename T>
+static inline void vecErase(Vec &v, const T &val)
+{
+	v.erase(std::remove(v.begin(), v.end(), val), v.end());
+}
 
 #define nameof(varType) #varType
 #define typeof(varType) typeid(varType).name()
